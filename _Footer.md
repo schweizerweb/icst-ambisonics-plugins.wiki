@@ -1,1 +1,1 @@
-© 2023 @ ICST
+Developped at ZHdK ICST © 2023
