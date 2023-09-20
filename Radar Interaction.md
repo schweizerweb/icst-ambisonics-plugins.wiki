@@ -1,5 +1,7 @@
 # Radar Interaction
 
+## Encoder and Decoder
+
 Actions available in Encoder and Decoder:
 
 | Action | Mouse/Keyboard |
@@ -10,6 +12,8 @@ Actions available in Encoder and Decoder:
 | Select Point | Click Point |
 | Select Multiple Points | Shift + Click Multiple Points or Select rectangular Region using Drag-Drop |
 | Move Point(s) | Drag-Drop Selected Point(s) |
+
+## Multi-Channel-Encoder
 
 Actions available in Multi-Channel-Encoder only:
 
@@ -25,7 +29,10 @@ Actions available in Multi-Channel-Encoder only:
 | Rotate Point(s) around Group Point(s) | Alt -> Drag-Drop Rotate-Around-Group-Symbol |
 | Rotate Group(s) around Origin | Alt -> Drag-Drop Rotate-Around-Origin-Symbol |
 
+## Sound
+
 Actions affecting sound:
+
 | Action | Mouse/Keyboard |
 | ------ | -------------- |
 | Mute selected source/speaker | Ctrl + Shift + m |

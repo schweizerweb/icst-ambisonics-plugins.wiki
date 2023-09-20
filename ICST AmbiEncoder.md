@@ -61,8 +61,8 @@ This sections defines the source points (= audio channels) and optional group po
 | Parameter        | Description    |
 | ------------- |:-------------|
 | Enable Doppler | Doppler calculation can be enabled/disabled per Encoder instance (this setting will be used for all sources within this instance). |
-| Distance Encoding | Distance encoding is an optional feature and can be enabled/disabled using the first checkbox. Distance encoding presets can be saved and loaded independently from other presets. For more information, see [Encoder_DistanceEncoding](/Encoder_DistanceEncoding.md) |
-| Air Absorbtion | Adds additional impression of distance using a desiatnce dependent filter. For more information, see [Encoder_DistanceEncoding](/Encoder_DistanceEncoding.md)  |
+| Distance Encoding | Distance encoding is an optional feature and can be enabled/disabled using the first checkbox. Distance encoding presets can be saved and loaded independently from other presets. For more information, see [Encoder_DistanceEncoding](/Distance Encoding.md) |
+| Air Absorbtion | Adds additional impression of distance using a desiatnce dependent filter. For more information, see [Encoder_DistanceEncoding](/Distance Encoding.md)  |
 
 ### Radar
 

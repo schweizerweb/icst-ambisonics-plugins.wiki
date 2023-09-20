@@ -48,6 +48,7 @@ Edit mode: Toggle between speaker edit mode and source display mode
 | Button ***manage filters*** | import/export/reset/delete speaker filter presets |
 
 ##### Speaker list
+
 | Columns | Description |
 | ------- | ----------- |
 | CH | Channel Index |
@@ -64,6 +65,7 @@ Edit mode: Toggle between speaker edit mode and source display mode
 | Filter | Shows if any filter is active, the filter curve is displayed as thumbnail. A click on the thumbnail opens the detailled filter setting dialog |
 
 ##### Buttons
+
 | Button | Description |
 | ------ | ----------- |
 | Test all speakers | Sends a white noise signal [clockwise] to the speakers |
