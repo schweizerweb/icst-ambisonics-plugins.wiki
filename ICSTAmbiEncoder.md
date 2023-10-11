@@ -120,14 +120,16 @@ The following gains are applied:
 
 | Channel | Formula |
 | --- | --- |
-| W | $atan(scaledDistance*{PI \over 2}) \over scaledDistance*{PI \over 2}$ |
-| All other | $(1-e^{-scaledDistance})*{atan(scaledDistance*{PI \over 2}) \over scaledDistance*{PI \over 2}}$ |
+| W | $atan(scaledDistance*{\pi \over 2}) \over scaledDistance*{\pi \over 2}$ |
+| All other | $(1-e^{-scaledDistance})*{atan(scaledDistance*{\pi \over 2}) \over scaledDistance*{\pi \over 2}}$ |
 
 ### Advanced
 
 This method is based on the formulas above, extended with two user-definable variables (advancedFactor, advancedExponent) that affect the shape of the curve **outside the unit circle**:
 
-All channels are multiplied with the result of the following expression: pow(1 - advancedFactor * (distance - unitCircle), advancedExponent)
+All channels are multiplied with the result of the following expression: 
+
+$$ (1 - advancedFactor * (distance - unitCircle))^{advancedExponent} $$
 
 #### Exponential and Inverse Proportional
 
@@ -138,7 +140,7 @@ Inside (same formula for both algorithms):
 | Channel | Formula |
 | ------- | ------- |
 | W | $1$ |
-| All other | $(distance*{1 \over unitCircle})^{-centerCurve}*(1-dbUnit)+dbUnit$ |
+| All other | ${(distance*{1 \over unitCircle})^{-centerCurve}}*(1-dbUnit)+dbUnit$ |
 
 Outside (for all channels):
 
@@ -151,7 +153,7 @@ Outside (for all channels):
 
 Currently there is one possibility implemented, to simulate simplified air absorption. The basic idea is, to apply a first order low pass filter with a cut-off frequency that depends on the distance of the source from the center. The "intensity" parameter allows to adjust the impact of distance change on the filter. The formula used is as follows:
 
-$$f_{cutoff} = 20000*exp(-0.1*distance*intensity)$$
+$$f_{cutoff} = 20000*\exp({-0.1*distance*intensity})$$
 
 with:
 
