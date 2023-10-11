@@ -28,6 +28,8 @@ Actions available in Multi-Channel-Encoder only:
 | Stretch Group | Alt -> Stretchsymbol -> Mouse Up/down to increase/decrease stretch |
 | Rotate Point(s) around Group Point(s) | Alt -> Drag-Drop Rotate-Around-Group-Symbol |
 | Rotate Group(s) around Origin | Alt -> Drag-Drop Rotate-Around-Origin-Symbol |
+| Activate Source | Doubleclick at wanted position |
+| Activate Multiple Sources in regular shape | Shift + Doubleclick at wanted center of the shape |
 
 ## Sound
 

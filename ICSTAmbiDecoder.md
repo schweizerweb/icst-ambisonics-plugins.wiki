@@ -1,6 +1,6 @@
 # ICST AmbiDecoder
 
-<img src="Screenshot_Decoder_2.3.1.png" width=250>
+<img src="Screenshot_Decoder_3.0.0.png" width=250>
 
 ## General
 
@@ -21,24 +21,22 @@ Note: The following Coordinate system of type Navigation (clockwise angle) is as
 
 The number of processed output channels corresponds to the number of defined speakers in the plug-in. A maximum of 64 channels is supported.
 
-## Settings <img src=settings.png height=30>
-
-Click on the settings button opens an always-on-top window, containing all plugin settings. The individual tabs are described here:
-
-### Viewing-Layers
+## Viewing-Layers
 
 * Edit mode: Shows the speaker placements.
 * Standard mode: Shows all movements and placements from all connected AmbiEncoder-Plugin.
 
-### Parameter-Editor
+## Settings <img src=settings.png height=30>
 
-![Decoder_Settings](Screenshot_Decoder_2.3.1_Settings.png)
+Click on the settings button opens an always-on-top window, containing all plugin settings. The individual tabs are described here:
 
-#### Speakers
+![Decoder_Settings](Screenshot_Decoder_3.0.0_Settings.png)
+
+### Speakers
 
 Edit mode: Toggle between speaker edit mode and source display mode
 
-##### Presets
+#### Presets
 
 | Control | Description |
 | ------- | ----------- |
@@ -47,7 +45,7 @@ Edit mode: Toggle between speaker edit mode and source display mode
 | Button ***manage*** | import/export/reset/delete presets |
 | Button ***manage filters*** | import/export/reset/delete speaker filter presets |
 
-##### Speaker list
+#### Speaker list
 
 | Columns | Description |
 | ------- | ----------- |
@@ -64,7 +62,7 @@ Edit mode: Toggle between speaker edit mode and source display mode
 | Test | Speaker audio tester - White noise generator for each individual channels |
 | Filter | Shows if any filter is active, the filter curve is displayed as thumbnail. A click on the thumbnail opens the detailled filter setting dialog |
 
-##### Buttons
+#### Buttons
 
 | Button | Description |
 | ------ | ----------- |
@@ -72,7 +70,7 @@ Edit mode: Toggle between speaker edit mode and source display mode
 | CSV | Import/Export speaker settings list from/into a CSV file |
 | Scaling | Allows to proportionally stretch/shrink the existing speaker placements in all 3 dimensions (X/Y/Z) |
 
-##### Filters
+#### Filters
 
 (can be individually configured for each speaker)
 
@@ -85,7 +83,7 @@ Edit mode: Toggle between speaker edit mode and source display mode
 | Graph | The filter curve is precalculated and displayed in the graph |
 | Presets | Settings can be loaded from presets, or saved to a new preset |
 
-#### Ambisonics
+### Ambisonics
 
 The following channel weightings can be selected:
 
@@ -98,7 +96,7 @@ The following channel weightings can be selected:
 
 The ambisonics order can be selected at the top right corner.
 
-#### OSC
+### OSC
 
 | Setting | Description |
 | ------- | ----------- |
