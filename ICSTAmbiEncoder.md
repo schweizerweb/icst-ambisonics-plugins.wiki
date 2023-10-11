@@ -120,8 +120,8 @@ The following gains are applied:
 
 | Channel | Formula |
 | --- | --- |
-| W | $atan(scaledDistance*{\pi \over 2}) \over scaledDistance*{\pi \over 2}$ |
-| All other | $(1 - e^{-scaledDistance})*atan(scaledDistance*{\pi \over 2}) \over scaledDistance*{\pi \over 2}$ |
+| W | $atan(scaledDistance*{\pi \over 2}) \over scaledDistance * {\pi \over 2}$ |
+| All other | $(1 - e^{-scaledDistance}) * atan(scaledDistance * {\pi \over 2}) \over scaledDistance * {\pi \over 2}$ |
 
 ### Advanced
 
