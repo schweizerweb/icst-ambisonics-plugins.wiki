@@ -120,8 +120,8 @@ The following gains are applied:
 
 | Channel | Formula |
 | --- | --- |
-| W | $atan(scaledDistance*{\pi \over 2}) \over scaledDistance * {\pi \over 2}$ |
-| All other | $(1 - e^{-scaledDistance}) * atan(scaledDistance * {\pi \over 2}) \over scaledDistance * {\pi \over 2}$ |
+| W | $\Large atan(scaledDistance*{\pi \over 2}) \over scaledDistance * {\pi \over 2}$ |
+| All other | $\Large (1 - e^{-scaledDistance}) * atan(scaledDistance * {\pi \over 2}) \over scaledDistance * {\pi \over 2}$ |
 
 ### Advanced
 
@@ -129,7 +129,7 @@ This method is based on the formulas above, extended with two user-definable var
 
 All channels are multiplied with the result of the following expression: 
 
-$$ (1 - advancedFactor * (distance - unitCircle))^{advancedExponent} $$
+$$ \Large (1 - advancedFactor * (distance - unitCircle))^{advancedExponent} $$
 
 #### Exponential and Inverse Proportional
 
@@ -139,24 +139,24 @@ Inside (same formula for both algorithms):
 
 | Channel | Formula |
 | ------- | ------- |
-| W | $1$ |
-| All other | ${(distance*{1 \over unitCircle})^{-centerCurve}}*(1-dbUnit)+dbUnit$ |
+| W | $\Large 1$ |
+| All other | $\Large {(distance*{1 \over unitCircle})^{-centerCurve}}*(1-dbUnit)+dbUnit$ |
 
 Outside (for all channels):
 
 | Method | Formula |
 | ------ | ------- |
-| Exponential | $10^{ (distance-unitCircle)*{-dbUnit \over 20}}$ |
-| Inverse Proportional | ${(distance+(1-unitCircle))}^{-distanceAttenuation}$ |
+| Exponential | $\Large 10^{ (distance-unitCircle)*{-dbUnit \over 20}}$ |
+| Inverse Proportional | $\Large {(distance+(1-unitCircle))}^{-distanceAttenuation}$ |
 
 ### Air Absorption
 
 Currently there is one possibility implemented, to simulate simplified air absorption. The basic idea is, to apply a first order low pass filter with a cut-off frequency that depends on the distance of the source from the center. The "intensity" parameter allows to adjust the impact of distance change on the filter. The formula used is as follows:
 
-$$f_{cutoff} = 20000 * \exp({-0.1 * distance * intensity})$$
+$$\Large f_{cutoff} = 20000 * \exp({-0.1 * distance * intensity})$$
 
 with:
 
-$$f_{cutoff} = max(f_{cutoff}, 10)$$
+$$\Large f_{cutoff} = max(f_{cutoff}, 10)$$
 
-$$f_{cutoff} = min(f_{cutoff}, {sampleRate \over 2})$$
+$$\Large f_{cutoff} = min(f_{cutoff}, {sampleRate \over 2})$$
