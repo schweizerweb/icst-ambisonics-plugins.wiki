@@ -1,5 +1,3 @@
-# ICST AmbiDecoder
-
 <img src="Screenshot_Decoder_3.0.0.png" width=250>
 
 ## General

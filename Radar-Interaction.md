@@ -1,5 +1,3 @@
-# Radar Interaction
-
 ## Encoder and Decoder
 
 Actions available in Encoder and Decoder:

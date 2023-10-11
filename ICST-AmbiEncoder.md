@@ -1,5 +1,3 @@
-# ICST AmbiEncoder
-
 <img src="Screenshot_Encoder_3.0.0.png" width=250>
 
 ## General
