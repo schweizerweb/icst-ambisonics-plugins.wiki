@@ -151,9 +151,10 @@ Outside (for all channels):
 
 Currently there is one possibility implemented, to simulate simplified air absorption. The basic idea is, to apply a first order low pass filter with a cut-off frequency that depends on the distance of the source from the center. The "intensity" parameter allows to adjust the impact of distance change on the filter. The formula used is as follows:
 
-$$ f_{cutoff} = 20000*exp(-0.1*distance*intensity) $$
+$$f_{cutoff} = 20000*exp(-0.1*distance*intensity)$$
 
 with:
 
-$$ f_{cutoff} = max(f_{cutoff}, 10)$$
-$$ f_{cutoff} = min(f_{cutoff}, {sampleRate \over 2})$$
+$$f_{cutoff} = max(f_{cutoff}, 10)$$
+
+$$f_{cutoff} = min(f_{cutoff}, {sampleRate \over 2})$$

@@ -6,7 +6,7 @@ This Wiki provides a user manual, describing technical backgrounds and all avail
 
 Find individual pages here:
 
-* [ICST AmbiEncoder](/ICSTAmbiEncoder.md)
-* [ICST AmbiDecoder](/ICSTAmbiDecoder.md)
-* [Radar Interaction](/RadarInteraction.md)
-* [Tutorials](/Tutorials.md)
+* [ICST AmbiEncoder](ICSTAmbiEncoder.md)
+* [ICST AmbiDecoder](ICSTAmbiDecoder.md)
+* [Radar Interaction](RadarInteraction.md)
+* [Tutorials](Tutorials.md)
