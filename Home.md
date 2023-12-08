@@ -2,6 +2,8 @@ The ICST Ambisonics Plugins provide Encoding and Decoding of the Ambisonics B-Fo
 
 This Wiki provides a user manual, describing technical backgrounds and all available settings.
 
+![Screenshot ICST AmbiPlugins](Screenshot_AmbiPlugins_3.png)
+
 Find individual pages here:
 
 * [ICST AmbiEncoder](ICST-AmbiEncoder)
