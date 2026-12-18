@@ -2,7 +2,7 @@
 
 ## General
 
-The Animator is a timeline in the **Multi-Encoder** (since version 4.0). It moves and transforms **source groups** automatically, in sync with the DAW transport. It is not available in the Mono-Encoder, because that has no groups.
+The Animator is a timeline in the **Multi-Encoder** (since version 4.0). It moves and transforms **source groups** automatically, in sync with the DAW transport. It does not work in the Mono-Encoder, because that has no groups; the Animator buttons are shown there, but have no function.
 
 Each group gets its own timeline with two tracks:
 
@@ -254,7 +254,7 @@ Scenes can also be created outside the DAW with the [Animator Choreographer](htt
 
 | Problem | Solution |
 | ------- | -------- |
-| Animator does not open | Use the Multi-Encoder, not the Mono-Encoder |
+| Animator does nothing / does not open | Use the Multi-Encoder; the Animator does not work in the Mono-Encoder |
 | Clip shows no movement | Animator on? DAW playing? Start ≠ target? Clip muted? |
 | Action has no effect | At least one action in the clip? Timing type and value set? |
 | Group jumps at clip 2 | Set start of clip 2 = target of clip 1, or switch *Use Defined Start Position* off |

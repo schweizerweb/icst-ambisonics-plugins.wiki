@@ -17,7 +17,7 @@ Since Version 4.0, the Multi-Encoder contains the [Animator](ICST-Animator), a t
 | ------- | ----------- |
 | <img src=settings.png height=30> Settings | Opens the settings window (see below) |
 | <img src=help.png height=30> Help | Opens the help window (radar interaction, OSC syntax) |
-| <img src="Encoder_4.0.0_Animator_Buttons.png" height=30> Animator (Multi-Encoder only) | The play button switches the Animator on/off, the film reel button opens the Animator window. Both are highlighted while the Animator is active. See [ICST Animator](ICST-Animator). |
+| <img src="Encoder_4.0.0_Animator_Buttons.png" height=30> Animator (Multi-Encoder only, see [Mono-Encoder](#mono-encoder)) | The play button switches the Animator on/off, the film reel button opens the Animator window. Both are highlighted while the Animator is active. See [ICST Animator](ICST-Animator). |
 | Radar | Top view (X/Y) and front view (X/Z). See [Radar Interaction](Radar-Interaction). |
 
 The toolbar below the radar, with the point info line on the right:
@@ -36,6 +36,15 @@ The **point info line** shows the selected point: channel (CH), name and positio
 
 > [!WARNING]
 > Depending on the plug-in host, higher orders may be unavailable. Some hosts notify plugins about their number of available channels, others simply ignore non-existing channels.
+
+### Mono-Encoder
+
+<img src="Screenshot_Encoder_4.0.0_Mono.png" width=300>
+
+The Mono-Encoder (1 in, up to 64 out) encodes a single source. Its name is taken from the track name of the host, and the info line shows its position. It has the same settings window, help and radar as the Multi-Encoder, without the group functions.
+
+> [!NOTE]
+> The Animator buttons (1) are also shown in the Mono-Encoder, but the **Animator does not work in the Mono-Encoder**. The Animator moves groups, and the Mono-Encoder has none. Use the Multi-Encoder for animations.
 
 ### Input
 
