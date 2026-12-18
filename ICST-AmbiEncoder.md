@@ -184,7 +184,9 @@ To help the user estimating the generated network traffic, an indication is disp
 
 ## Distance Encoding
 
-AmbiEncoder comes with four different distance encoding options.
+AmbiEncoder comes with four different distance encoding options. They are selected with **Encoding Mode** in the [Encoding](#encoding) tab; the graph shows the resulting attenuation over the relative distance. Parameters that are not used by the selected mode are greyed out.
+
+<img src="Screenshot_Encoder_4.0.0_Distance_Encoding.png" width=600>
 
 ### Standard
 
