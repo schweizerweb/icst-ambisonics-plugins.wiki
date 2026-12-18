@@ -1,4 +1,4 @@
-<img src="Screenshot_Encoder_3.0.0.png" width=250>
+<img src="Screenshot_Encoder_4.0.0.png" width=300>
 
 ## General
 
@@ -8,6 +8,30 @@ AmbiEncoder-Plugins comes in two versions:
 * Multi-Encoder (up to 64 Mono-Sources).
 
 Since Version 3.0, the ICST Ambisonics Plugins are shipped with variable ambisonics order. The order can be defined in the settings window. This allows to switch between orders without recreating spatial information.
+
+Since Version 4.0, the Multi-Encoder contains the [Animator](ICST-Animator), a timeline for moving and transforming groups in sync with the DAW transport.
+
+### Main window
+
+| Control | Description |
+| ------- | ----------- |
+| <img src=settings.png height=30> Settings | Opens the settings window (see below) |
+| <img src=help.png height=30> Help | Opens the help window (radar interaction, OSC syntax) |
+| <img src="Encoder_4.0.0_Animator_Buttons.png" height=30> Animator (Multi-Encoder only) | The play button switches the Animator on/off, the film reel button opens the Animator window. Both are highlighted while the Animator is active. See [ICST Animator](ICST-Animator). |
+| Radar | Top view (X/Y) and front view (X/Z). See [Radar Interaction](Radar-Interaction). |
+| Point info bar | Shows and edits channel, name and position of the selected point. |
+
+The toolbar below the radar:
+
+![Radar toolbar](Encoder_4.0.0_Radar_Toolbar.png)
+
+| Button | Description |
+| ------ | ----------- |
+| Delete | Delete selected point(s)/group(s) |
+| Group | Group selected sources (Multi-Encoder) |
+| Ungroup | Ungroup sources, removes the group point (Multi-Encoder) |
+| Sphere | Toggle between full and half sphere display |
+| XYZ/AED | Toggle the position display of the point info bar between cartesian (XYZ) and polar (AED) coordinates |
 
 >[WARNING]
 >Depending on the plug-in host, higher orders may be unavailable. Some hosts notify plugins about their number of available channels, others simply ignore non-existing channels.
@@ -40,7 +64,10 @@ Click on the settings button opens an always-on-top window, containing all plugi
 
 ### Sources
 
-![Settings_Sources](Screenshot_Encoder_3.0.0_Sources.png)
+![Settings_Sources](Screenshot_Encoder_4.0.0_Sources.png)
+
+Sources and Groups in version 4.0: Blauert filter per source (1), group context menu (3) and source selection via *Edit...* (2).
+
 This sections defines the source points (= audio channels) and optional group points.
 | Parameter        | Description    |
 | ------------- |:-------------|
@@ -51,19 +78,22 @@ This sections defines the source points (= audio channels) and optional group po
 The following parameters are available in **Multi-Encoder** only:
 | Parameter        | Description    |
 | ------------- |:-------------|
-| Sources | Each source can be activated/deactivated individually. A deactivated audio source will not be processed and has therefore no CPU usage. For each source, the following parameters can be configured: <ul><li> Audio Channel (CH): Source definitions can be moved to other (physical) channels using the up/down buttons</li><li>Name: The name displayed in the radar view and used for OSC commands</li><li>XYZ/AED coordinates: According to the defined limits of the distance scaler. (Data base is always XYZ)</li><li>Gain [dB]: An individual gain can be applied to each audio source.</li><li>Color: The color for displaying the source can be selected by clicking on the color field.</li></ul> |
-| Groups | Up to 8 groups can be defined for position manipulation, affecting multiple audio sources at the same time. For each group, the following parameters can be defined:<ul><li>Channel (CH): Defines the automation parameter channels, used for this group point</li><li>Name: The name displayed in the radar view and used for OSC commands</li><li>XYZ/AED coordinates: Same as above</li><li>Points: Displays the number of attached audio sources, click on "Edit" allows to add/remove group sources</li><li>Color: Same as above |
+| Sources | Each source can be activated/deactivated individually. A deactivated audio source will not be processed and has therefore no CPU usage. For each source, the following parameters can be configured: <ul><li> Audio Channel (CH): Source definitions can be moved to other (physical) channels using the up/down buttons</li><li>Name: The name displayed in the radar view and used for OSC commands</li><li>XYZ/AED coordinates: According to the defined limits of the distance scaler. (Data base is always XYZ)</li><li>M & S: Mute and solo per source</li><li>Blauert: Enables the Blauert filter for this source (since 4.0, see [Encoding](#encoding))</li><li>Gain [dB]: An individual gain can be applied to each audio source.</li><li>Color: The color for displaying the source can be selected by clicking on the color field.</li></ul> |
+| Groups | Up to 8 groups can be defined for position manipulation, affecting multiple audio sources at the same time. For each group, the following parameters can be defined:<ul><li>Channel (CH): Defines the automation parameter channels, used for this group point</li><li>Name: The name displayed in the radar view and used for OSC commands</li><li>XYZ/AED coordinates: Same as above</li><li>Stretch and Rotation: Current stretch factor and rotation quaternion of the group</li><li>Points: Displays the number of attached audio sources, click on "Edit..." opens a selection of all 64 sources; ticked sources belong to the group</li><li>Color: Same as above</li></ul>Right-click on a group opens a context menu (since 4.0):<ul><li>Reset Stretch</li><li>Reset Rotation</li><li>Apply color to sources: applies the group color to all its sources</li></ul> |
 | Presets | Presets, containing all information of this page (including distance encoding), can be saved (button "save"), loaded (drop down list) and exported/imported/deleted/reset (button "manage..."). |
 
 ### Encoding
 
-![Settings_Encoding](Screenshot_Encoder_3.0.0_Encoding.png)
+![Settings_Encoding_Blauert](Screenshot_Encoder_4.0.0_Blauert_Mode.png)
+
+![Settings_Encoding](Screenshot_Encoder_Encoding_Distance.png)
 
 | Parameter        | Description    |
 | ------------- |:-------------|
-| Enable Doppler | Doppler calculation can be enabled/disabled per Encoder instance (this setting will be used for all sources within this instance). |
+| Doppler effect | Doppler calculation can be enabled/disabled per Encoder instance (this setting will be used for all sources within this instance). |
+| Blauert filter | Since 4.0. Enables the direction-dependent Blauert filter for this Encoder instance. The filter is applied to the sources whose *Blauert* checkbox is ticked in the Sources tab. Mode: *Standard* or *Height Only*. Intensity Factor: 0.1 ... 5.0. For more information, see below. |
 | Distance Encoding | Distance encoding is an optional feature and can be enabled/disabled using the first checkbox. Distance encoding presets can be saved and loaded independently from other presets. For more information, see below. |
-| Air Absorbtion | Adds additional impression of distance using a desiatnce dependent filter. For more information, see below. |
+| Air Absorption | Adds additional impression of distance using a distance dependent filter. For more information, see below. |
 
 ### Radar
 
@@ -88,9 +118,11 @@ This section configures OSC receiving. Receiving can be globally turned on/off, 
 
 In the lower section, user defined OSC commands can be defined, optionally with an action script (JavaScript). Row colors show activity of the respective OSC message (Red = Syntax error; Yellow = Syntax ok, no activity; Green = Receiving active). More information about the syntax can be found in the help section <img src="help.png" width=15>.
 
+Since version 3.2, the following JavaScript methods are available in addition to the position methods: `s.getGain([index])`, `s.setGain([index], [gain])`, `s.setName([index], [name])` and `s.setGroupName([index], [name])`. The complete list of methods is shown in the code editor of an OSC command.
+
 ### OSC Out
 
-![Settings_OSC_Out](Screenshot_Encoder_3.0.0_OSC_Out.png)
+![Settings_OSC_Out](Screenshot_Encoder_4.0.0_OSC_Out.png)
 
 #### Internal
 
@@ -98,7 +130,25 @@ This option allows the Encoder to send the positions of the active sources to th
 
 #### External
 
-Send Positions for External Usage: The positions of the audio sources can be sent as OSC message to a defined target/port. If "Continuous" is selected, positions are sent with the defined interval, independent of position changes, otherwise messages are triggered by position changes and the update rate is limited to the defined interval. In the list, there are 4 predefined OSC messages (yellow), which can be individually enabled/disabled. It is further possible to define own message styles, the specification can be found at the help button <img src="help.png" width=15> on the user interface. Presets can be defined recalled.
+Send Positions for External Usage: The positions of the audio sources and groups can be sent as OSC messages to any number of targets. If "Continuous" is selected, positions are sent with the defined interval, independent of position changes, otherwise messages are triggered by position changes and the update rate is limited to the defined interval.
+
+Each row of the target list defines one target:
+
+| Column | Description |
+| ------ | ----------- |
+| Enable | Switches the target on/off |
+| Host | IP address of the receiver |
+| Port | Target port |
+| OSC-Message | Message format. There are 4 predefined OSC messages (yellow): *ICST AmbiPlugins Standard XYZ Name*, *AED Name*, *XYZ Index* and *AED Index*. It is further possible to define own message styles, the specification can be found at the help button <img src="help.png" width=15> on the user interface. |
+| Type | Since 4.0. What is sent: *All Sources*, *All Groups*, *All Sources & Groups* or *Select...* |
+| ... | With type *Select...*, opens a selection of individual sources and groups |
+
+![Settings_OSC_Out_Select](Screenshot_Encoder_4.0.0_OSC_Out_Select.png)
+
+>[WARNING]
+>The selection refers to the **position in the list**. If sources or groups are reordered, added or removed later, the target may send different data.
+
+Target configurations can be saved and recalled with **presets...**.
 
 #### Traffic estimation
 
@@ -146,6 +196,30 @@ Outside (for all channels):
 | ------ | ------- |
 | Exponential | $\Large 10^{ (distance-unitCircle)*{-dbUnit \over 20}}$ |
 | Inverse Proportional | $\Large {(distance+(1-unitCircle))}^{-distanceAttenuation}$ |
+
+### Blauert Filter
+
+Since version 4.0, the Encoder can colour each source depending on its direction, following the directional bands described by Jens Blauert (*Spatial Hearing*). Sounds are perceived in front, behind, above or below the listener partly because of characteristic boosts in certain frequency bands. The filter emphasises these bands according to the source position and thereby supports front/back and elevation perception, especially on loudspeaker arrays with few layers and in binaural monitoring.
+
+The filter consists of six peak filters. Their gain grows linearly with the Y coordinate (front/back) and the Z coordinate (above/below) of the source and is scaled by the Intensity Factor. The values below apply to a coordinate of ±1 at Intensity Factor 1:
+
+| Band | Frequency | Active for | Gain |
+| ---- | --------- | ---------- | ------------------------ |
+| Rear | 1 kHz | sources behind the listener | +4 dB |
+| Front low | 350 Hz | sources in front | +2 dB |
+| Front high | 4 kHz | sources in front | +4 dB |
+| Above | 8 kHz | sources above | +5 dB |
+| Below high | 8 kHz | sources below | −4 dB |
+| Below low | 700 Hz | sources below | +2.5 dB |
+
+| Mode | Description |
+| ---- | ----------- |
+| Standard | Front/back and above/below bands are used. |
+| Height Only | The front/back bands are ignored, the colouring depends on elevation only. Useful for a spherical presentation without frontal orientation. |
+
+![Blauert Intensity](Screenshot_Encoder_4.0.0_Blauert_Intensity.png)
+
+The **Intensity Factor** (0.1 ... 5.0) scales all band gains. Start with low values and compare with the filter switched off.
 
 ### Air Absorption
 

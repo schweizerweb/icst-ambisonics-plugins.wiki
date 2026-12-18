@@ -1,12 +1,37 @@
 The ICST Ambisonics Plugins provide Encoding and Decoding of the Ambisonics B-Format, as well as several additional tools for spatial audio production.
 
-This Wiki provides a user manual, describing technical backgrounds and all available settings.
+This Wiki provides a user manual, describing technical backgrounds and all available settings. It covers **version 4.0**.
 
-![Screenshot ICST AmbiPlugins](Screenshot_AmbiPlugins_3.png)
+![Screenshot ICST AmbiPlugins 4.0: Multi-Encoder with four groups and the Animator](Screenshot_AmbiPlugins_4.png)
 
 Find individual pages here:
 
 * [ICST AmbiEncoder](ICST-AmbiEncoder)
 * [ICST AmbiDecoder](ICST-AmbiDecoder)
+* [ICST Animator](ICST-Animator)
 * [Radar Interaction](Radar-Interaction)
 * [Tutorials](Tutorials)
+
+## What's new
+
+### Version 4.0
+
+Version 4.0.0 was released on 9 November 2026 ([download](https://github.com/schweizerweb/icst-ambisonics-plugins/releases/tag/4.0.0)).
+
+* **Animator** (Multi-Encoder): a timeline that moves and transforms source groups in sync with the DAW transport. Scenes can be exported and imported as XML. See [ICST Animator](ICST-Animator).
+* **Blauert filter** (Encoder): direction-dependent filtering based on Blauert's directional bands, switchable per source, with the modes *Standard* and *Height Only* and an adjustable intensity.
+* **OSC Out** (Encoder): optionally send group positions; each external target sends all sources, all groups, both, or a selection.
+* **Groups** (Multi-Encoder): the context menu offers *Reset Stretch*, *Reset Rotation* and *Apply color to sources*.
+* **Radar**: toggle between full and half sphere, toggle XYZ/AED display in the point info bar.
+* **Decoder filters**: Q value adjustable with the mouse wheel.
+
+### Versions 3.1 and 3.2
+
+* **Multi-Decoder mode** (3.1): up to four decoder units in one plugin, each with its own speaker subset, order, weighting and filters.
+* **Decoder filters** (3.1): up to 8 filters per speaker, filter gain in dB.
+* **JavaScript** (3.2): new methods `s.getGain`, `s.setGain`, `s.setName` and `s.setGroupName` for OSC In scripts.
+* **Speaker test** (3.2): uses pink noise instead of white noise.
+* Disabled speakers are skipped in processing.
+
+> [!IMPORTANT]
+> The dialog-based animator of earlier versions was removed. Its configurations stored in older projects are no longer read.

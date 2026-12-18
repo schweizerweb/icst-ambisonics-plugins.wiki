@@ -1,4 +1,6 @@
-<img src="Screenshot_Decoder_3.0.0.png" width=250>
+![ICST AmbiDecoder with speaker settings](Screenshot_Decoder_Overview.png)
+
+Decoder window with horizontal radar (1), vertical radar (2), point info (3), settings and help (4), speaker list (5), channel weights (6), settings menu (7), OSC (8) and Multi-Decoder mode (9).
 
 ## General
 
@@ -28,20 +30,19 @@ The number of processed output channels corresponds to the number of defined spe
 
 Click on the settings button opens an always-on-top window, containing all plugin settings. The individual tabs are described here:
 
-![Decoder_Settings](Screenshot_Decoder_3.0.0_Settings.png)
+### Menu
+
+Presets and other functions are accessed through the menu bar at the top of the settings window:
+
+| Menu | Items |
+| ---- | ----- |
+| Speaker | **Edit mode** (toggle between speaker edit mode and source display mode), **Save preset**, **Load preset**, **Manage presets...**, **Import/Export** (e.g. CSV) |
+| Decoding | **Save preset**, **Load preset**, **Manage preset...** for the decoding settings (order, weighting, Multi-Decoder units) |
+| Filter | **Manage preset...** for speaker filter presets |
+| Options | **Backup all presets** (stores all preset files in a ZIP file), **Restore all presets** |
+| ? | **About...** |
 
 ### Speakers
-
-Edit mode: Toggle between speaker edit mode and source display mode
-
-#### Presets
-
-| Control | Description |
-| ------- | ----------- |
-| Drop down list | choose existing preset |
-| Button ***save*** | store current settings as preset |
-| Button ***manage*** | import/export/reset/delete presets |
-| Button ***manage filters*** | import/export/reset/delete speaker filter presets |
 
 #### Speaker list
 
@@ -57,28 +58,36 @@ Edit mode: Toggle between speaker edit mode and source display mode
 | Color | Color of the speaker in the radar view |
 | Mute | Individual mute for each speaker |
 | Gain [dB] | An individual gain for each speaker can be applied |
-| Test | Speaker audio tester - White noise generator for each individual channels |
-| Filter | Shows if any filter is active, the filter curve is displayed as thumbnail. A click on the thumbnail opens the detailled filter setting dialog |
+| Test | Speaker audio tester - pink noise generator for each individual channel |
+| Filter | Checkbox to enable/disable the filter of this speaker. The filter curve is displayed as thumbnail. A click on the thumbnail opens the detailed filter setting dialog |
 
 #### Buttons
 
 | Button | Description |
 | ------ | ----------- |
-| Test all speakers | Sends a white noise signal [clockwise] to the speakers |
-| CSV | Import/Export speaker settings list from/into a CSV file |
-| Scaling | Allows to proportionally stretch/shrink the existing speaker placements in all 3 dimensions (X/Y/Z) |
+| add / remove | Add or remove speakers |
+| scaling | Allows to proportionally stretch/shrink the existing speaker placements in all 3 dimensions (X/Y/Z) |
+| test all speakers | Sends a pink noise signal to the speakers, one after the other |
+| up / down | Move the selected speaker in the list |
+
+Right-click (or Ctrl-click) on a selection of several speakers opens a context menu:
+
+* **Apply Color from CH n**, **Apply Filter from CH n**, **Apply Gain from CH n**: copy the value of the clicked speaker to all selected speakers
+* **Gain -0.5 dB** / **Gain +0.5 dB**: change the gain of all selected speakers
 
 #### Filters
 
-(can be individually configured for each speaker)
+Each speaker has a filter bank of up to 8 filters.
+
+![Decoder_Filter](Screenshot_Decoder_Filter.png)
 
 | Parameter | Description |
 | --------- | ----------- |
-| Type | Filter types: <ul><li>Low pass</li><li>High Pass</li><li>Band Pass</li><li>Low Pass 1st order</li><li>High Pass 1st order</li><li>Notch</li><li>Low Shelf</li><li>High Shelf</li><li>Peak</li></ul> |
+| Type | Filter types: <ul><li>Off</li><li>Low-Pass</li><li>Band-Pass</li><li>High-Pass</li><li>Low-Pass (O1), 1st order</li><li>High-Pass (O1), 1st order</li><li>Notch</li><li>Low Shelf</li><li>High Shelf</li><li>Peak</li></ul> |
 | Frequency [Hz] | Cut-off/Center-Frequency for the filter |
-| Q-Value | Used for all filters, except 1st order low/high pass |
-| Gain factor | Used for notch, peak, low/high shelf filters |
-| Graph | The filter curve is precalculated and displayed in the graph |
+| Q value | Used for all filters, except 1st order low/high pass. Can also be changed with the mouse wheel. |
+| Gain [dB] | Used for notch, peak, low/high shelf filters |
+| Graph | The filter curve is precalculated and displayed in the graph. Filters can also be edited by dragging their handles in the graph. |
 | Presets | Settings can be loaded from presets, or saved to a new preset |
 
 ### Ambisonics
@@ -93,6 +102,21 @@ The following channel weightings can be selected:
 | Manual | The weights of each ambisonics-dimension can be individually changed using the sliders |
 
 The ambisonics order can be selected at the top right corner.
+
+### Multi-Decoder mode
+
+Since version 3.1, the Decoder can run up to four decoder units in parallel. All units receive the same B-format input, but each unit addresses its own subset of speakers and has its own settings. This allows, for example, to decode the top, middle and bottom layer of a loudspeaker array differently.
+
+![Decoder_MultiDecoder](Screenshot_Decoder_MultiDecoder.png)
+
+| # | Control | Description |
+| - | ------- | ----------- |
+| 1 | Multi-Decoder mode | Activates/deactivates Multi-Decoder mode |
+| 2 | # Decoders | Number of decoder units (up to 4) |
+| 3 | Unit controls | Per unit: name, speaker subset (*n speakers*), ambisonics order, channel weighting, filter on/off with curve thumbnail, gain knob [dB] and mute (M) |
+| 4 | Filter graph | Shows the filter curves of all units in their unit colors |
+
+Recommended procedure: first verify speaker order and levels for each unit, then compare order, weighting and filters.
 
 ### OSC
 

@@ -29,6 +29,10 @@ Actions available in Multi-Channel-Encoder only:
 | Activate Source | Doubleclick at wanted position |
 | Activate Multiple Sources in regular shape | Shift + Doubleclick at wanted center of the shape |
 
+## Animator
+
+While the [Animator](ICST-Animator) is switched on, groups cannot be positioned manually in the radar. Switch the Animator off before moving groups by hand.
+
 ## Sound
 
 Actions affecting sound:
