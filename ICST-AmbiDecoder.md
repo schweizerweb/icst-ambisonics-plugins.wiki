@@ -81,7 +81,9 @@ Right-click (or Ctrl-click) on a selection of several speakers opens a context m
 
 Each speaker has a filter bank of up to 8 filters.
 
-![Decoder_Filter](Screenshot_Decoder_Filter.png)
+Click on the filter curve in the column *Filter* of the speaker list to open the filter window:
+
+![Decoder_Filter](Screenshot_Decoder_4.0.0_Filter.png)
 
 | Parameter | Description |
 | --------- | ----------- |
@@ -90,9 +92,17 @@ Each speaker has a filter bank of up to 8 filters.
 | Q value | Used for all filters, except 1st order low/high pass. Can also be changed with the mouse wheel. |
 | Gain [dB] | Used for notch, peak, low/high shelf filters |
 | Graph | The filter curve is pre-calculated and displayed in the graph. Filters can also be edited by dragging their handles in the graph. |
+| Bypass filter | Bypasses the whole filter bank of this speaker |
+| FFT | Shows the spectrum of this speaker's signal in the graph; the display level can be adjusted with *Scaler [dB]* |
 | Presets | Settings can be loaded from presets, or saved to a new preset |
 
 ### Ambisonics
+
+<img src="Screenshot_Decoder_4.0.0_Ambisonics.png" width=700>
+
+*Ambisonics and OSC sections of the speaker settings window, with Multi-Decoder mode off and channel weights set to Manual.*
+
+With **Multi-Decoder mode** off, one decoder is used for all speakers. **Ambisonics order** sets the decoding order, **Channel weights** the weighting of the ambisonics channels. With Multi-Decoder mode on, these settings are made per decoder unit, see [Multi-Decoder mode](#multi-decoder-mode).
 
 The following channel weightings can be selected:
 
@@ -101,9 +111,8 @@ The following channel weightings can be selected:
 | In-phase | The weighting of ambisonics channels is based on the order of the channels. [calculate in phase](https://www.zhdk.ch/file/live/6b/6b596cd1d45e8b5caad2242a2971f5bda279cf8e/2007_neukom_aes_ambipanning.pdf) |
 | Max-rE | Same with slightly different algorithm |
 | Basic | Sets all weights to 1 |
-| Manual | The weights of each ambisonics-dimension can be individually changed using the sliders |
+| Manual | The weights of each order (m = 0 … order) can be changed individually with the sliders |
 
-The ambisonics order can be selected at the top right corner.
 
 ### Multi-Decoder mode
 
@@ -121,6 +130,8 @@ Since version 3.1, the Decoder can run up to four decoder units in parallel. All
 Recommended procedure: first verify speaker order and levels for each unit, then compare order, weighting and filters.
 
 ### OSC
+
+The OSC section is at the bottom of the speaker settings window (see image above).
 
 | Setting | Description |
 | ------- | ----------- |
