@@ -19,6 +19,7 @@ This Wiki provides a user manual, describing technical backgrounds and all avail
 
 Find individual pages here:
 
+* [Installation](Installation)
 * [ICST AmbiEncoder](ICST-AmbiEncoder)
 * [ICST AmbiDecoder](ICST-AmbiDecoder)
 * [ICST Animator](ICST-Animator)
