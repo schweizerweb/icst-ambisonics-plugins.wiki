@@ -11,26 +11,26 @@
 
 ## General
 
-Since Version 3.0, the ICST Ambisonics Plugins are shipped with variable ambisonics order. The order can be defined in the settings window. This allows to switch between orders without recreating spatial information.
+Since version 3.0, the ICST Ambisonics Plugins have a variable ambisonics order. The order is set in the settings window, so it can be changed without recreating the spatial information.
 
 ### Input
 
-The number of used input signals equals to the number of ambisonics channels of the chosen ambisonics order.
+The number of input signals equals the number of ambisonics channels of the chosen order, i.e. (order + 1)².
 
 Requirements:
 
 * ACN channel order [Ambisonic Channels](https://ambisonics.ch/post/ambisonic-channels-sequence)
 * SN3D normalization
 
-Note: The following Coordinate system of type Navigation (clockwise angle) is assumed. The AmbiX cartesian coordinate system (Right = +X, Front = +Y, Top = +Z).
+Note: Angles follow the navigation convention (azimuth clockwise). The cartesian coordinates follow the AmbiX convention: Right = +X, Front = +Y, Top = +Z.
 
 ### Output
 
-The number of processed output channels corresponds to the number of defined speakers in the plug-in. A maximum of 64 channels is supported.
+The number of processed output channels corresponds to the number of defined speakers in the plugin. A maximum of 64 channels is supported.
 
 ## Settings <img src=settings.png height=30>
 
-Click on the settings button opens an always-on-top window, containing all plugin settings. The individual tabs are described here:
+A click on the settings button opens the always-on-top window *Speaker settings* with all plugin settings. Its sections are described below.
 
 ### Menu
 
@@ -41,7 +41,7 @@ Presets and other functions are accessed through the menu bar at the top of the 
 | Speaker | **Edit mode** (toggles between edit mode, which shows and edits the speaker placements, and presentation mode, which shows the sources of all connected Encoders via [OSC](#osc)), **Save preset**, **Load preset**, **Manage presets...**, **Import/Export** (e.g. CSV) |
 | Decoding | **Save preset**, **Load preset**, **Manage preset...** for the decoding settings (order, weighting, Multi-Decoder units) |
 | Filter | **Manage preset...** for speaker filter presets |
-| Options | **Backup all presets** (stores all preset files in a ZIP file), **Restore all presets** |
+| Options | **Backup all presets** (stores all preset files in a ZIP file), **Restore all presets** (from such a ZIP file) |
 | ? | **About...** |
 
 #### Preset Manager
@@ -68,17 +68,17 @@ The Encoder uses the same Preset Manager (button **manage...** in the settings).
 
 | Columns | Description |
 | ------- | ----------- |
-| CH | Channel Index |
+| CH | Channel index |
 | Name | Speaker name (display) |
 | X, Y, Z | Cartesian speaker coordinates in meters |
 | A, E | Polar speaker coordinates: azimuth and elevation in degrees |
 | D [m] | Distance from the center of the room in meters |
 | Delay [ms] | Total sound delay from speaker to center |
-| Delay comp. [ms] | Automatic Delay compensation for the speaker position in milliseconds |
+| Delay comp. [ms] | Automatic delay compensation for the speaker position in milliseconds |
 | Color | Color of the speaker in the radar view |
-| Mute | Individual mute for each speaker |
+| M & S | Mute and solo for each speaker |
 | Gain [dB] | An individual gain for each speaker can be applied |
-| Test | Speaker audio tester - pink noise generator for each individual channel |
+| Test | Speaker test: pink noise on this channel |
 | Filter | Checkbox to enable/disable the filter of this speaker. The filter curve is displayed as thumbnail. A click on the thumbnail opens the detailed filter setting dialog |
 
 #### Buttons
@@ -86,7 +86,7 @@ The Encoder uses the same Preset Manager (button **manage...** in the settings).
 | Button | Description |
 | ------ | ----------- |
 | add / remove | Add or remove speakers |
-| scaling | Allows to proportionally stretch/shrink the existing speaker placements in all 3 dimensions (X/Y/Z) |
+| scaling | Proportionally stretches/shrinks the existing speaker placements in all 3 dimensions (X/Y/Z) |
 | test all speakers | Sends a pink noise signal to the speakers, one after the other |
 | up / down | Move the selected speaker in the list |
 
@@ -106,7 +106,7 @@ Click on the filter curve in the column *Filter* of the speaker list to open the
 | Parameter | Description |
 | --------- | ----------- |
 | Type | Filter types: <ul><li>Off</li><li>Low-Pass</li><li>Band-Pass</li><li>High-Pass</li><li>Low-Pass (O1), 1st order</li><li>High-Pass (O1), 1st order</li><li>Notch</li><li>Low Shelf</li><li>High Shelf</li><li>Peak</li></ul> |
-| Frequency [Hz] | Cut-off/Center-Frequency for the filter |
+| Frequency [Hz] | Cut-off or center frequency of the filter |
 | Q value | Used for all filters, except 1st order low/high pass. Can also be changed with the mouse wheel. |
 | Gain [dB] | Used for notch, peak, low/high shelf filters |
 | Graph | The filter curve is pre-calculated and displayed in the graph. Filters can also be edited by dragging their handles in the graph. |
@@ -126,15 +126,14 @@ The following channel weightings can be selected:
 
 | Method | Description |
 | ------ | ----------- |
-| In-phase | The weighting of ambisonics channels is based on the order of the channels. [calculate in phase](https://www.zhdk.ch/file/live/6b/6b596cd1d45e8b5caad2242a2971f5bda279cf8e/2007_neukom_aes_ambipanning.pdf) |
-| Max-rE | Same with slightly different algorithm |
+| In-phase | The weighting of the ambisonics channels depends on their order ([paper](https://www.zhdk.ch/file/live/6b/6b596cd1d45e8b5caad2242a2971f5bda279cf8e/2007_neukom_aes_ambipanning.pdf)) |
+| Max-rE | Similar, with a slightly different algorithm |
 | Basic | Sets all weights to 1 |
 | Manual | The weights of each order (m = 0 … order) can be changed individually with the sliders |
 
-
 ### Multi-Decoder mode
 
-Since version 3.1, the Decoder can run up to four decoder units in parallel. All units receive the same B-format input, but each unit addresses its own subset of speakers and has its own settings. This allows, for example, to decode the top, middle and bottom layer of a loudspeaker array differently.
+Since version 3.1, the Decoder can run up to four decoder units in parallel. All units receive the same B-format input, but each unit addresses its own subset of speakers and has its own settings. This allows, for example, decoding the top, middle and bottom layer of a loudspeaker array differently.
 
 ![Decoder_MultiDecoder](Screenshot_Decoder_4.0.0_MultiDecoder.png)
 
@@ -149,10 +148,10 @@ Recommended procedure: first verify speaker order and levels for each unit, then
 
 ### OSC
 
-The OSC section is at the bottom of the speaker settings window (see image above).
+The OSC section is at the bottom of the speaker settings window (see image in [Ambisonics](#ambisonics)). The Encoders send their source positions to this port, see [OSC Out](ICST-AmbiEncoder#internal).
 
 | Setting | Description |
 | ------- | ----------- |
-| Enable | Enable/Disable OSC receiving |
-| OSC-Port | Defines the OSC-Port for receiving OSC messages from AmbiEncoders. (default: 50000) |
-| Timeout [ms] | Timeout interval between the OSC-messages (default: 1000 ms). Sources will disappear if no updated position within this time frame is received. |
+| Receive OSC messages | Enables/disables OSC receiving |
+| OSC-Port | Port for receiving the positions from the AmbiEncoders (default: 50000) |
+| Timeout [ms] | Timeout between two OSC messages (default: 1000 ms). A source disappears if no updated position is received within this time. |

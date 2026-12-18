@@ -23,15 +23,15 @@ This Wiki provides a user manual, describing technical backgrounds and all avail
 Version 4.0.0 was released on 9 November 2026 ([download](https://github.com/schweizerweb/icst-ambisonics-plugins/releases/tag/4.0.0)).
 
 * **Animator** (Multi-Encoder): a timeline that moves and transforms source groups in sync with the DAW transport. Scenes can be exported and imported as XML. See [ICST Animator](ICST-Animator).
-* **Blauert filter** (Encoder): direction-dependent filtering based on Blauert's directional bands, switchable per source, with the modes *Standard* and *Height Only* and an adjustable intensity.
-* **OSC Out** (Encoder): optionally send group positions; each external target sends all sources, all groups, both, or a selection.
+* **Blauert filter** (Encoder): direction-dependent filtering based on Blauert's directional bands, switchable per source, with the modes *Standard* and *Height Only* and an adjustable intensity. See [Blauert Filter](ICST-AmbiEncoder#blauert-filter).
+* **OSC Out** (Encoder): optionally send group positions; each external target sends all sources, all groups, both, or a selection. See [OSC Out](ICST-AmbiEncoder#osc-out).
 * **Groups** (Multi-Encoder): the context menu offers *Reset Stretch*, *Reset Rotation* and *Apply color to sources*.
-* **Radar**: toggle between full and half sphere, toggle XYZ/AED display in the point info bar.
+* **Radar**: toggle between full and half sphere, toggle XYZ/AED display in the point info line.
 * **Decoder filters**: Q value adjustable with the mouse wheel.
 
 ### Versions 3.1 and 3.2
 
-* **Multi-Decoder mode** (3.1): up to four decoder units in one plugin, each with its own speaker subset, order, weighting and filters.
+* **Multi-Decoder mode** (3.1): up to four decoder units in one plugin, each with its own speaker subset, order, weighting and filters. See [Multi-Decoder mode](ICST-AmbiDecoder#multi-decoder-mode).
 * **Decoder filters** (3.1): up to 8 filters per speaker, filter gain in dB.
 * **JavaScript** (3.2): new methods `s.getGain`, `s.setGain`, `s.setName` and `s.setGroupName` for OSC In scripts.
 * **Speaker test** (3.2): uses pink noise instead of white noise.

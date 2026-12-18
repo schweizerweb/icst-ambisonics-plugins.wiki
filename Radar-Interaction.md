@@ -11,14 +11,14 @@ Actions available in Encoder and Decoder:
 | Move View | Right Mouse Button Drag-Drop |
 | Zoom In | Right Mouse Button Click / MouseWheel |
 | Zoom Out | Shift + Right Mouse Button Click / MouseWheel |
-| Reset Zoom | Home-Button (OSX: Fn + Left Arrow) |
+| Reset Zoom | Home key (macOS: Fn + Left Arrow) |
 | Select Point | Click Point |
-| Select Multiple Points | Shift + Click Multiple Points or Select rectangular Region using Drag-Drop |
+| Select Multiple Points | Shift + Click Multiple Points or select a rectangular region with drag and drop |
 | Move Point(s) | Drag-Drop Selected Point(s) |
 
-## Multi-Channel-Encoder
+## Multi-Encoder
 
-Actions available in Multi-Channel-Encoder only:
+Actions available in the Multi-Encoder only:
 
 | Action | Mouse/Keyboard |
 | ------ | -------------- |
@@ -31,8 +31,8 @@ Actions available in Multi-Channel-Encoder only:
 | Stretch Group | Alt + MouseWheel, or Alt -> Stretchsymbol -> Mouse Up/down to increase/decrease stretch |
 | Rotate Point(s) around Group Point(s) | Alt -> Drag-Drop Rotate-Around-Group-Symbol |
 | Rotate Group(s) around Origin | Alt -> Drag-Drop Rotate-Around-Origin-Symbol |
-| Activate Source | Doubleclick at wanted position |
-| Activate Multiple Sources in regular shape | Shift + Doubleclick at wanted center of the shape |
+| Activate Source | Double-click at the desired position |
+| Activate Multiple Sources in regular shape | Shift + double-click at the desired center of the shape |
 
 ## Animator
 

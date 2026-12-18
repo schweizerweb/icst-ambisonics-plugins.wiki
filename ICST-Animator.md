@@ -260,7 +260,7 @@ Scenes can also be created outside the DAW with the [Animator Choreographer](htt
 | Group jumps at clip 2 | Set start of clip 2 = target of clip 1, or switch *Use Defined Start Position* off |
 | Repetition jumps back | Enable **Palindrome** for open paths |
 | Loop does not repeat identically | Set **Use Start Value** (orange corner marker) |
-| Animator "does nothing" | Check X/Y/Z automation of the group and the *Automation Control* mode |
+| Animator is on, but a group does not move | Check X/Y/Z automation of the group and the *Automation Control* mode |
 | Polar movement takes an unexpected way | Use MoveTo (Cartesian) for a straight line; Polar always takes the shortest arc |
 
 ## Recommended Workflow

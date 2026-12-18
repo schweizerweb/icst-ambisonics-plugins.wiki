@@ -1,6 +1,6 @@
 ## Video Tutorials
 
-[https://ambisonics.ch/](https://ambisonics.ch/)
+Guides, video tutorials and a blog about the ICST AmbiPlugins can be found on [ambisonics.ch](https://ambisonics.ch/page/icst-ambisonics-plugins).
 
 ## OSC Snippets
 

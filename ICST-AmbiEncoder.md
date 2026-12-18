@@ -2,14 +2,14 @@
 
 ## General
 
-AmbiEncoder-Plugins comes in two versions:
+The AmbiEncoder comes in two versions:
 
-* Mono-Encoder (Mono-Sources)
-* Multi-Encoder (up to 64 Mono-Sources).
+* [Mono-Encoder](#mono-encoder): one mono source
+* Multi-Encoder: up to 64 mono sources and 8 groups
 
-Since Version 3.0, the ICST Ambisonics Plugins are shipped with variable ambisonics order. The order can be defined in the settings window. This allows to switch between orders without recreating spatial information.
+Since version 3.0, the ICST Ambisonics Plugins have a variable ambisonics order. The order is set in the settings window, so it can be changed without recreating the spatial information.
 
-Since Version 4.0, the Multi-Encoder contains the [Animator](ICST-Animator), a timeline for moving and transforming groups in sync with the DAW transport.
+Since version 4.0, the Multi-Encoder contains the [Animator](ICST-Animator), a timeline for moving and transforming groups in sync with the DAW transport.
 
 ### Main window
 
@@ -50,15 +50,15 @@ The Mono-Encoder (1 in, up to 64 out) encodes a single source. The info line bel
 
 Audio signal:
 
-* A Mono Audio Signal for Mono-Encoder
-* Up to 64 Mono Channels for Multichannel-Version
+* Mono-Encoder: one mono audio signal
+* Multi-Encoder: up to 64 mono channels
 
 Automation parameters:
 
-* Cartesian Coordinates: X/Y/Z  for each Input channel (absolute if individual, relative if connected to a group)
-* Individual Gain for each Input channel
-* Cartesian Coordinates: X/Y/Z  for up to 8 group points
-* Rotation Quaternion for up to 8 groups.
+* Cartesian coordinates X/Y/Z for each input channel (absolute if individual, relative if connected to a group)
+* Individual gain for each input channel
+* Cartesian coordinates X/Y/Z for up to 8 group points
+* Rotation quaternion for up to 8 groups
 * Stretch factor for up to 8 groups
 
 ### Output
@@ -70,7 +70,7 @@ B-format according to the following standards:
 
 ## Settings <img src=settings.png height=30>
 
-Click on the settings button opens an always-on-top window, containing all plugin settings. The individual tabs are described here:
+A click on the settings button opens an always-on-top window with all plugin settings. The individual tabs are described below.
 
 ### Sources
 
@@ -82,17 +82,19 @@ Details in version 4.0: Blauert filter per source (1), source selection via *Edi
 
 ![Settings_Sources](Screenshot_Encoder_4.0.0_Sources.png)
 
-This sections defines the source points (= audio channels) and optional group points.
-| Parameter        | Description    |
-| ------------- |:-------------|
-| Ambisonics order | Defines the ambisonics order of the output. Make sure, the required number of channels (in brackets) are lower or equal the actual number of used audio channels. |
-| Distance Scaler | The automation parameters are, due to the nature of automation parameters, limited to a certain range (-1...+1). In order to allow positions outside of this box, as well as later scaling to different room sizes, a conversion between automation parameter coordinates and "real" coordinates is performed. The distance scaler defines the highest possible value of X-, Y- and Z-coordinates. Using a tan/atan-compression, an infinite space can also be projected to the given -1...+1-space (check box "Infinite"). |
-| Master gain | A master gain can be applied to ALL audio sources. This allows easy compensation of volume reduction due to B-format level-security-limits. **Note: Using values higher than 0 can result in distortion and physical system damage and health injuries. Be careful and use it only if you know, what you do!** |
+This tab defines the source points (= audio channels) and optional group points.
 
-The following parameters are available in **Multi-Encoder** only:
 | Parameter        | Description    |
 | ------------- |:-------------|
-| Sources | Each source can be activated/deactivated individually. A deactivated audio source will not be processed and has therefore no CPU usage. For each source, the following parameters can be configured: <ul><li> Audio Channel (CH): Source definitions can be moved to other (physical) channels using the up/down buttons</li><li>Name: The name displayed in the radar view and used for OSC commands</li><li>XYZ/AED coordinates: According to the defined limits of the distance scaler. (Data base is always XYZ)</li><li>M & S: Mute and solo per source</li><li>Blauert: Enables the Blauert filter for this source (since 4.0, see [Encoding](#encoding))</li><li>Gain [dB]: An individual gain can be applied to each audio source.</li><li>Color: The color for displaying the source can be selected by clicking on the color field.</li></ul> |
+| Ambisonics order | Defines the ambisonics order of the output. Make sure that the required number of channels (in brackets) is lower than or equal to the number of audio channels of the track. |
+| Distance Scaler | The automation parameters are, due to the nature of automation parameters, limited to a certain range (-1...+1). In order to allow positions outside of this box, as well as later scaling to different room sizes, a conversion between automation parameter coordinates and "real" coordinates is performed. The distance scaler defines the highest possible value of X-, Y- and Z-coordinates. Using a tan/atan-compression, an infinite space can also be projected to the given -1...+1-space (check box "Infinite"). |
+| Master gain | A master gain can be applied to ALL audio sources. This allows easy compensation of volume reduction due to B-format level-security-limits. **Note: Using values higher than 0 can result in distortion and physical system damage and health injuries. Be careful and use it only if you know what you are doing!** |
+
+The following parameters are available in the **Multi-Encoder** only:
+
+| Parameter        | Description    |
+| ------------- |:-------------|
+| Sources | Each source can be activated/deactivated individually. A deactivated audio source will not be processed and has therefore no CPU usage. For each source, the following parameters can be configured: <ul><li> Audio Channel (CH): Source definitions can be moved to other (physical) channels using the up/down buttons</li><li>Name: The name displayed in the radar view and used for OSC commands</li><li>XYZ/AED coordinates: According to the defined limits of the distance scaler. (internally, positions are always stored as XYZ)</li><li>M & S: Mute and solo per source</li><li>Blauert: Enables the Blauert filter for this source (since 4.0, see [Encoding](#encoding))</li><li>Gain [dB]: An individual gain can be applied to each audio source.</li><li>Color: The color for displaying the source can be selected by clicking on the color field.</li></ul> |
 | Groups | Up to 8 groups can be defined for position manipulation, affecting multiple audio sources at the same time. For each group, the following parameters can be defined:<ul><li>Channel (CH): Defines the automation parameter channels, used for this group point</li><li>Name: The name displayed in the radar view and used for OSC commands</li><li>XYZ/AED coordinates: Same as above</li><li>Stretch and Rotation: Current stretch factor and rotation quaternion of the group</li><li>Points: Displays the number of attached audio sources, click on "Edit..." opens a selection of all 64 sources; ticked sources belong to the group</li><li>Color: Same as above</li></ul>Right-click on a group opens a context menu (since 4.0):<ul><li>Reset Stretch</li><li>Reset Rotation</li><li>Apply color to sources: applies the group color to all its sources</li></ul> |
 | Presets | Presets, containing all information of this page (including distance encoding), can be saved (button "save"), loaded (drop down list) and exported/imported/deleted/reset (button "manage..."). |
 
@@ -107,7 +109,7 @@ The following parameters are available in **Multi-Encoder** only:
 | Doppler effect | Doppler calculation can be enabled/disabled per Encoder instance (this setting will be used for all sources within this instance). |
 | Blauert filter | Since 4.0. Enables the direction-dependent Blauert filter for this Encoder instance. The filter is applied to the sources whose *Blauert* checkbox is ticked in the Sources tab. Mode: *Standard* or *Height Only*. Intensity Factor: 0.1 ... 5.0. For more information, see below. |
 | Distance Encoding | Distance encoding is an optional feature and can be enabled/disabled using the first checkbox. Distance encoding presets can be saved and loaded independently from other presets. For more information, see below. |
-| Air Absorption | Adds additional impression of distance using a distance dependent filter. For more information, see below. |
+| Air Absorption | Adds an additional impression of distance with a distance-dependent filter. For more information, see below. |
 
 ### Radar
 
@@ -140,7 +142,7 @@ This section configures OSC receiving.
 | Show OSC Log | Opens a window showing all incoming OSC messages in real time, for debugging. Invalid messages are marked red, with a description why they failed. Warnings can optionally be hidden (*hide warnings*). |
 | Definitions | List of user defined OSC patterns (see below), with **add**, **delete** and **presets...** to save and load sets of definitions |
 
-**Note: Flooding the log with high frequent OSC messages can slow down the Encoder and defer user interactions.**  
+**Note: Flooding the log with high-frequency OSC messages can slow down the Encoder and delay user interactions.**
 
 In the lower section, user defined OSC commands can be defined, optionally with an action script (JavaScript). Row colors show activity of the respective OSC message (Red = Syntax error; Yellow = Syntax ok, no activity; Green = Receiving active). More information about the syntax can be found in [Tutorials](Tutorials#osc-snippets) and in the help section <img src="help.png" width=15>.
 
@@ -152,11 +154,11 @@ Since version 3.2, the following JavaScript methods are available in addition to
 
 #### Internal
 
-This option allows the Encoder to send the positions of the active sources to the decoder for the position overview. The positions will be sent using the defined time interval. Make sure, it's lower than the Timeout defined in the Decoder plugin. The format of this OSC message is proprietary, therefore undocumented and should not be used for other purposes!
+This option allows the Encoder to send the positions of the active sources to the decoder for the position overview. The positions will be sent using the defined time interval. Make sure it is lower than the timeout defined in the Decoder plugin. The format of this OSC message is proprietary, therefore not documented and should not be used for other purposes.
 
 #### External
 
-Send Positions for External Usage: The positions of the audio sources and groups can be sent as OSC messages to any number of targets. If "Continuous" is selected, positions are sent with the defined interval, independent of position changes, otherwise messages are triggered by position changes and the update rate is limited to the defined interval.
+The positions of the audio sources and groups can be sent as OSC messages to any number of targets. If "Continuous" is selected, positions are sent with the defined interval, independent of position changes, otherwise messages are triggered by position changes and the update rate is limited to the defined interval.
 
 Each row of the target list defines one target:
 
@@ -165,7 +167,7 @@ Each row of the target list defines one target:
 | Enable | Switches the target on/off |
 | Host | IP address of the receiver |
 | Port | Target port |
-| OSC-Message | Message format. There are 4 predefined OSC messages (yellow): *ICST AmbiPlugins Standard XYZ Name*, *AED Name*, *XYZ Index* and *AED Index*. It is further possible to define own message styles, the specification can be found at the help button <img src="help.png" width=15> on the user interface. |
+| OSC-Message | Message format. There are 4 predefined OSC messages (yellow): *ICST AmbiPlugins Standard XYZ Name*, *AED Name*, *XYZ Index* and *AED Index*. Custom message formats are also possible; the specification is shown by the help button <img src="help.png" width=15> on the user interface. |
 | Type | Since 4.0. What is sent: *All Sources*, *All Groups*, *All Sources & Groups* or *Select...* |
 | ... | With type *Select...*, opens a selection of individual sources and groups |
 
@@ -180,7 +182,7 @@ Target configurations can be saved and recalled with **presets...**.
 
 #### Traffic estimation
 
-To help the user estimating the generated network traffic, an indication is displayed at the bottom left corner of the window.
+An estimate of the generated network traffic is displayed in the bottom left corner of the window.
 
 ## Distance Encoding
 
@@ -209,7 +211,7 @@ All channels are multiplied with the result of the following expression:
 
 $$ \Large (1 - advancedFactor * (distance - unitCircle))^{advancedExponent} $$
 
-#### Exponential and Inverse Proportional
+### Exponential and Inverse Proportional
 
 These algorithms are approximations of the distance encoding algorithms used by the ICST MaxMSP Ambisonics Externals. The curve is separated into two sections, inside/outside the unit circle.
 
@@ -227,9 +229,9 @@ Outside (for all channels):
 | Exponential | $\Large 10^{ (distance-unitCircle)*{-dbUnit \over 20}}$ |
 | Inverse Proportional | $\Large {(distance+(1-unitCircle))}^{-distanceAttenuation}$ |
 
-### Blauert Filter
+## Blauert Filter
 
-Since version 4.0, the Encoder can colour each source depending on its direction, following the directional bands described by Jens Blauert (*Spatial Hearing*). Sounds are perceived in front, behind, above or below the listener partly because of characteristic boosts in certain frequency bands. The filter emphasises these bands according to the source position and thereby supports front/back and elevation perception, especially on loudspeaker arrays with few layers and in binaural monitoring.
+Since version 4.0, the Encoder can color each source depending on its direction, following the directional bands described by Jens Blauert (*Spatial Hearing*). Sounds are perceived in front, behind, above or below the listener partly because of characteristic boosts in certain frequency bands. The filter emphasizes these bands according to the source position and thereby supports front/back and elevation perception, especially on loudspeaker arrays with few layers and in binaural monitoring.
 
 The filter is switched on in the [Encoding](#encoding) tab, where the mode (*Standard* or *Height Only*) and the Intensity Factor are set (1):
 
@@ -249,15 +251,15 @@ The filter consists of six peak filters. Their gain grows linearly with the Y co
 | Mode | Description |
 | ---- | ----------- |
 | Standard | Front/back and above/below bands are used. |
-| Height Only | The front/back bands are ignored, the colouring depends on elevation only. Useful for a spherical presentation without frontal orientation. |
+| Height Only | The front/back bands are ignored, the coloring depends on elevation only. Useful for a spherical presentation without frontal orientation. |
 
 ![Blauert Intensity](Screenshot_Encoder_4.0.0_Blauert_Intensity.png)
 
 The **Intensity Factor** (0.1 ... 5.0) scales all band gains. Start with low values and compare with the filter switched off.
 
-### Air Absorption
+## Air Absorption
 
-Currently there is one possibility implemented, to simulate simplified air absorption. The basic idea is, to apply a first order low pass filter with a cut-off frequency that depends on the distance of the source from the center. The "intensity" parameter allows to adjust the impact of distance change on the filter. The formula used is as follows:
+Air absorption is simulated in a simplified way: a first order low pass filter is applied with a cut-off frequency that depends on the distance of the source from the center. The *Intensity* parameter adjusts how strongly a change of distance affects the filter. The formula used is as follows:
 
 $$\Large f_{cutoff} = 20000 * \exp({-0.1 * distance * intensity})$$
 
