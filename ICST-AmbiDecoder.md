@@ -44,6 +44,24 @@ Presets and other functions are accessed through the menu bar at the top of the 
 | Options | **Backup all presets** (stores all preset files in a ZIP file), **Restore all presets** |
 | ? | **About...** |
 
+#### Preset Manager
+
+**Manage presets...** opens the Preset Manager. It lists all presets of this type with their creation date.
+
+<img src="Screenshot_Decoder_4.0.0_Preset_Manager.png" width=600>
+
+| Control | Description |
+| ------- | ----------- |
+| Apply | Loads the preset of this row |
+| Remove | Deletes the selected presets (several rows can be selected) |
+| Remove All | Deletes all presets of this type |
+| Restore Defaults | Restores the presets shipped with the plugin; user changes to these presets are overwritten (with confirmation) |
+| Import | Imports preset files (XML). Files can also be dropped onto the window. |
+| Export | Exports the selected presets to a folder |
+| Export All | Exports all presets of this type to a folder |
+
+The Encoder uses the same Preset Manager (button **manage...** in the settings).
+
 ### Speakers
 
 #### Speaker list
