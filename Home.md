@@ -14,6 +14,9 @@ User manual for version 4.0 · developed at <a href="https://www.zhdk.ch/forschu
 
 The ICST Ambisonics Plugins encode and decode the Ambisonics B-format and offer several additional tools for spatial audio production. This wiki is the user manual: it describes the technical background and all available settings.
 
+> [!TIP]
+> **New to the ICST AmbiPlugins?** The online guide on ambisonics.ch explains the signal flow and the first steps in REAPER: [Overview](https://ambisonics.ch/icst-ambisonics-plugins/01_overview/) → [How it Works](https://ambisonics.ch/icst-ambisonics-plugins/03_how_it_works/) → [Quick Start](https://ambisonics.ch/icst-ambisonics-plugins/04_quick_start/)
+
 ![ICST AmbiPlugins 4.0: Multi-Encoder, Animator, Decoder and speaker filters](Screenshot_AmbiPlugins_4.0_Collage.png)
 
 ## Pages
@@ -26,6 +29,7 @@ The ICST Ambisonics Plugins encode and decode the Ambisonics B-format and offer 
 | [ICST Animator](ICST-Animator) | Timeline for group movements (new in 4.0) |
 | [Radar Interaction](Radar-Interaction) | Mouse and keyboard control of the radar |
 | [OSC](OSC) | OSC messages for receiving and sending |
+| [Glossary](Glossary) | Short explanations of the terms used in this wiki |
 | [Tutorials](Tutorials) | Video tutorials ([YouTube](https://www.youtube.com/@ZHDK_ICST/videos)), [online guide](https://ambisonics.ch/icst-ambisonics-plugins/01_overview/) and OSC snippets |
 
 ## What's new

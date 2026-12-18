@@ -1,3 +1,5 @@
+> See also in the online guide: [ICST Decoder](https://ambisonics.ch/icst-ambisonics-plugins/08_icst_decoder/) · [ICST MultiDecoder](https://ambisonics.ch/icst-ambisonics-plugins/09_icst_multidecoder/)
+
 ![ICST AmbiDecoder 4.0 with speaker settings](Screenshot_Decoder_4.0.0.png)
 
 | # | Element | # | Element |
@@ -19,7 +21,7 @@ The number of input signals equals the number of ambisonics channels of the chos
 
 Requirements:
 
-* ACN channel order [Ambisonic Channels](https://ambisonics.ch/post/ambisonic-channels-sequence)
+* ACN channel order [Ambisonic Channels](https://ambisonics.ch/ambisonics-101/#4-what-is-b-format)
 * SN3D normalization
 
 Note: Angles follow the navigation convention (azimuth clockwise). The cartesian coordinates follow the AmbiX convention: Right = +X, Front = +Y, Top = +Z.

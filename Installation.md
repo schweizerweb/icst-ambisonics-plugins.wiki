@@ -1,3 +1,5 @@
+> See also in the online guide: [Installation](https://ambisonics.ch/icst-ambisonics-plugins/02_installation/) · [Downloads](https://ambisonics.ch/icst-ambisonics-plugins/08_downloads/)
+
 ## Download
 
 The current release is available on GitHub: [Download Latest Release](https://github.com/schweizerweb/icst-ambisonics-plugins/releases/latest). Version 4.0.0 provides the following installers:
@@ -71,7 +73,7 @@ The installer contains templates for [REAPER](https://www.reaper.fm):
 | Track templates (ICST_AmbiPlugins) | Multi-Encoder (8 and 16 sources), Decoder, and decoder setups for ICST rooms (IA Space, KompStudio, Labor) |
 | Track templates (ICST_AmbiPlugins_3rdParty) | AMBEO A-to-B, ATMOS 7.1.4, B-format FX (IEM), DearVR binaural, RØDE Soundfield, ZYLIA mic input |
 
-The templates in *ICST_AmbiPlugins_3rdParty* need third-party plugins. Download links: [ambisonics.ch](https://ambisonics.ch/post/icst-ambiplugins-templates).
+The templates in *ICST_AmbiPlugins_3rdParty* need third-party plugins. Download links: [ambisonics.ch](https://ambisonics.ch/icst-ambisonics-plugins/05_open_track_templates/).
 
 > [!NOTE]
 > If a previous version of the ICST AmbiPlugins is installed, clean up the REAPER template folders manually before installing the new version.
@@ -87,4 +89,4 @@ Since version 4.0, the old Animator of the Encoder settings was replaced by the 
 
 * Issues and feedback: [GitHub Issues](https://github.com/schweizerweb/icst-ambisonics-plugins/issues)
 * Source code: [GitHub](https://github.com/schweizerweb/icst-ambisonics-plugins)
-* Guide, tutorials, blog: [ambisonics.ch](https://ambisonics.ch/page/icst-ambisonics-plugins)
+* Guide, tutorials, blog: [ambisonics.ch](https://ambisonics.ch/icst-ambisonics-plugins/01_overview/)

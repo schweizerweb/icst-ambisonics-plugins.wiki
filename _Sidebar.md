@@ -1,6 +1,8 @@
 **[Home](Home)**
 
 **Getting started**
+* [How it works](https://ambisonics.ch/icst-ambisonics-plugins/03_how_it_works/) ↗
+* [Quick Start](https://ambisonics.ch/icst-ambisonics-plugins/04_quick_start/) ↗
 * [Installation](Installation)
 * [Tutorials](Tutorials)
 
@@ -16,6 +18,7 @@
 **Reference**
 * [Radar Interaction](Radar-Interaction)
 * [OSC](OSC)
+* [Glossary](Glossary)
 
 **Links**
 * [Download](https://github.com/schweizerweb/icst-ambisonics-plugins/releases/latest)

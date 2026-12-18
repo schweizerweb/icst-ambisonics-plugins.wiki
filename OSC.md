@@ -1,3 +1,5 @@
+> See also in the online guide: [OSC](https://ambisonics.ch/icst-ambisonics-plugins/13_osc/) · [64 Sources (OSC)](https://ambisonics.ch/icst-ambisonics-plugins/13a_open_stage_control_64_sources/)
+
 The ICST AmbiEncoder understands a set of standard OSC messages. They can be used to control sources, groups and distance encoding from external software or controllers (e.g. Max, Pure Data, SuperCollider, Open Stage Control, TouchOSC, IanniX). The same reference is available in the plugin: click on the help button <img src="help.png" width=15>.
 
 ## Receiving (OSC In)

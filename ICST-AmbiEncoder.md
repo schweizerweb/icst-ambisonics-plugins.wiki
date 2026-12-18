@@ -1,3 +1,5 @@
+> See also in the online guide: [ICST Encoders](https://ambisonics.ch/icst-ambisonics-plugins/10_icst_encoders/)
+
 <img src="Screenshot_Encoder_4.0.0.png" width=300>
 
 ## General
@@ -65,7 +67,7 @@ Automation parameters:
 
 B-format according to the following standards:
 
-* [ACN channel order](https://ambisonics.ch/post/ambisonic-channels-sequence)
+* [ACN channel order](https://ambisonics.ch/ambisonics-101/#4-what-is-b-format)
 * SN3D normalization
 
 ## Settings <img src=settings.png height=30>

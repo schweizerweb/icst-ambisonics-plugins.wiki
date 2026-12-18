@@ -1,3 +1,5 @@
+> See also in the online guide: [ICST Animator](https://ambisonics.ch/icst-ambisonics-plugins/11_animator/)
+
 ![Animator with Multi-Encoder](Animator_Open.webp)
 
 ## General
