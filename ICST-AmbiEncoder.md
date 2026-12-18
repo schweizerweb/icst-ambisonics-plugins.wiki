@@ -41,7 +41,7 @@ The **point info line** shows the selected point: channel (CH), name and positio
 
 <img src="Screenshot_Encoder_4.0.0_Mono.png" width=300>
 
-The Mono-Encoder (1 in, up to 64 out) encodes a single source. Its name is taken from the track name of the host, and the info line shows its position. It has the same settings window, help and radar as the Multi-Encoder, without the group functions.
+The Mono-Encoder (1 in, up to 64 out) encodes a single source. The info line below the radar shows its name and position. It has the same settings window, help and radar as the Multi-Encoder, without the group functions.
 
 > [!NOTE]
 > The Animator buttons (1) are also shown in the Mono-Encoder, but the **Animator does not work in the Mono-Encoder**. The Animator moves groups, and the Mono-Encoder has none. Use the Multi-Encoder for animations.
