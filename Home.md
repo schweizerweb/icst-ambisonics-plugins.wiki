@@ -4,6 +4,8 @@ This Wiki provides a user manual, describing technical backgrounds and all avail
 
 ![Screenshot ICST AmbiPlugins 4.0: Multi-Encoder with four groups and the Animator](Screenshot_AmbiPlugins_4.png)
 
+![Screenshot ICST AmbiDecoder with speaker settings](Screenshot_Decoder_Overview.png)
+
 Find individual pages here:
 
 * [ICST AmbiEncoder](ICST-AmbiEncoder)
