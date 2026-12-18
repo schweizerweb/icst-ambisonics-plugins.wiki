@@ -113,7 +113,9 @@ In this section, the radar display settings are defined.
 
 ### OSC In
 
-![Settings_OSC_In](Screenshot_Encoder_3.0.0_OSC_In.png)
+![Settings_OSC_In](Screenshot_Encoder_4.0.0_OSC_In.png)
+
+The info button <img src="help.png" width=15> of a definition shows the allowed placeholders (see [Tutorials](Tutorials#placeholders)).
 
 This section configures OSC receiving.
 
@@ -155,6 +157,8 @@ Each row of the target list defines one target:
 | ... | With type *Select...*, opens a selection of individual sources and groups |
 
 ![Settings_OSC_Out_Select](Screenshot_Encoder_4.0.0_OSC_Out_Select.png)
+
+With type *Select...*, the **...** button opens a list of all 64 sources and 8 groups; ticked entries are sent by this target.
 
 > [!WARNING]
 > The selection refers to the **position in the list**. If sources or groups are reordered, added or removed later, the target may send different data.

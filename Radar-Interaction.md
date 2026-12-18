@@ -1,9 +1,14 @@
+The same reference is available in the plugin: click on the help button <img src="help.png" width=15> and open the tab **Radar Interaction**. The help window also contains the tabs **OSC Syntax** (see [OSC](OSC)), **Documentation** and **Tutorials**.
+
+![Help window: Radar Interaction](Screenshot_Encoder_4.0.0_Help_Radar.png)
+
 ## Encoder and Decoder
 
 Actions available in Encoder and Decoder:
 
 | Action | Mouse/Keyboard |
 | ------ | -------------- |
+| Move View | Right Mouse Button Drag-Drop |
 | Zoom In | Right Mouse Button Click / MouseWheel |
 | Zoom Out | Shift + Right Mouse Button Click / MouseWheel |
 | Reset Zoom | Home-Button (OSX: Fn + Left Arrow) |
@@ -23,7 +28,7 @@ Actions available in Multi-Channel-Encoder only:
 | Select Multiple Groups | Shift + Click Multiple Group Points |
 | Move Group(s) | Drag-Drop Selected Group Point(s) |
 | Move Group Point(s) only | Shift + Drag-Drop Selected Group Point(s) |
-| Stretch Group | Alt -> Stretchsymbol -> Mouse Up/down to increase/decrease stretch |
+| Stretch Group | Alt + MouseWheel, or Alt -> Stretchsymbol -> Mouse Up/down to increase/decrease stretch |
 | Rotate Point(s) around Group Point(s) | Alt -> Drag-Drop Rotate-Around-Group-Symbol |
 | Rotate Group(s) around Origin | Alt -> Drag-Drop Rotate-Around-Origin-Symbol |
 | Activate Source | Doubleclick at wanted position |
