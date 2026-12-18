@@ -20,5 +20,5 @@
 **Links**
 * [Download](https://github.com/schweizerweb/icst-ambisonics-plugins/releases/latest)
 * [Issues](https://github.com/schweizerweb/icst-ambisonics-plugins/issues)
-* [ambisonics.ch](https://ambisonics.ch/)
+* [Online guide](https://ambisonics.ch/icst-ambisonics-plugins/01_overview/)
 * [YouTube](https://www.youtube.com/@ZHDK_ICST/videos)

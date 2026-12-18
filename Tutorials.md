@@ -1,7 +1,8 @@
 ## Video Tutorials
 
 > [!TIP]
-> **All videos of the ICST are on YouTube: [youtube.com/@ZHDK_ICST/videos](https://www.youtube.com/@ZHDK_ICST/videos)**
+> * **Online guide:** [ambisonics.ch – ICST Ambisonics Plugins](https://ambisonics.ch/icst-ambisonics-plugins/01_overview/)
+> * **Videos:** [youtube.com/@ZHDK_ICST/videos](https://www.youtube.com/@ZHDK_ICST/videos)
 
 ### ICST Ambisonics Plugins series
 
@@ -13,7 +14,16 @@
 </tr>
 </table>
 
-More guides, tutorials and a blog about the ICST AmbiPlugins: [ambisonics.ch](https://ambisonics.ch/page/icst-ambisonics-plugins)
+### Online guide on ambisonics.ch
+
+The [online guide](https://ambisonics.ch/icst-ambisonics-plugins/01_overview/) explains the complete workflow in REAPER, step by step. Good starting points:
+
+| Topic | Page |
+| ----- | ---- |
+| First working session | [Quick Start](https://ambisonics.ch/icst-ambisonics-plugins/04_quick_start/) → [Step by Step Setup](https://ambisonics.ch/icst-ambisonics-plugins/06_step_by_step_setup/) |
+| Templates | [Track Templates](https://ambisonics.ch/icst-ambisonics-plugins/05_open_track_templates/) |
+| Export | [Render B-Format in REAPER](https://ambisonics.ch/icst-ambisonics-plugins/12_render_bformat/) |
+| Tips | [Best Practices](https://ambisonics.ch/icst-ambisonics-plugins/17_best_practices/), [Shortcuts](https://ambisonics.ch/icst-ambisonics-plugins/07_shortcuts/) |
 
 ## OSC Snippets
 
