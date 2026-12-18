@@ -114,7 +114,7 @@ The ambisonics order can be selected at the top right corner.
 
 Since version 3.1, the Decoder can run up to four decoder units in parallel. All units receive the same B-format input, but each unit addresses its own subset of speakers and has its own settings. This allows, for example, to decode the top, middle and bottom layer of a loudspeaker array differently.
 
-![Decoder_MultiDecoder](Screenshot_Decoder_MultiDecoder.png)
+![Decoder_MultiDecoder](Screenshot_Decoder_4.0.0_MultiDecoder.png)
 
 | # | Control | Description |
 | - | ------- | ----------- |
