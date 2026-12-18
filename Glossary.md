@@ -52,7 +52,7 @@ Short explanations of the terms used in this wiki. For a general introduction to
 | Basic | All weights 1 (no weighting). |
 | Multi-Decoder mode | Up to four decoder units in one Decoder, each with its own speaker subset, order, weighting and filters. See [Multi-Decoder mode](ICST-AmbiDecoder#multi-decoder-mode). |
 | Delay compensation | Delay applied to closer speakers so that the sound of all speakers arrives at the center at the same time. |
-| Presentation mode | Decoder radar mode that shows the sources of all Encoders that send their positions via OSC. See [Menu](ICST-AmbiDecoder#menu). |
+| Presentation mode | Decoder radar mode that shows the sources of all Encoders that send their positions via OSC. Edit mode off. See [Edit mode and presentation mode](ICST-AmbiDecoder#edit-mode-and-presentation-mode). |
 
 ## Control
 

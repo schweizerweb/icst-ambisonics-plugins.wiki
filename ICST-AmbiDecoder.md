@@ -40,11 +40,24 @@ Presets and other functions are accessed through the menu bar at the top of the 
 
 | Menu | Items |
 | ---- | ----- |
-| Speaker | **Edit mode** (toggles between edit mode, which shows and edits the speaker placements, and presentation mode, which shows the sources of all connected Encoders via [OSC](#osc)), **Save preset**, **Load preset**, **Manage presets...**, **Import/Export** (e.g. CSV) |
+| Speaker | **Edit mode** (toggles between edit mode and presentation mode, see [below](#edit-mode-and-presentation-mode)), **Save preset**, **Load preset**, **Manage presets...**, **Import/Export** (e.g. CSV) |
 | Decoding | **Save preset**, **Load preset**, **Manage preset...** for the decoding settings (order, weighting, Multi-Decoder units) |
 | Filter | **Manage preset...** for speaker filter presets |
 | Options | **Backup all presets** (stores all preset files in a ZIP file), **Restore all presets** (from such a ZIP file) |
 | ? | **About...** |
+
+#### Edit mode and presentation mode
+
+<img src="Screenshot_Decoder_4.0.0_Presentation_Mode.png" width=700>
+
+**Speaker → Edit mode** (1) switches the radar between two modes:
+
+| Mode | Radar shows |
+| ---- | ----------- |
+| Edit mode on | The speakers; their positions can be edited in the radar and in the speaker list |
+| Edit mode off (presentation mode) | All incoming sources of all active Encoders (2), Mono- and Multi-Encoders, with their names, in real time. The speakers are not shown. |
+
+For the presentation mode, **Receive OSC messages** must be enabled in the [OSC](#osc) section of the Decoder, and the Encoders must send their positions to the Decoder ([OSC Out → Internal](ICST-AmbiEncoder#internal)), with the same port.
 
 #### Preset Manager
 
