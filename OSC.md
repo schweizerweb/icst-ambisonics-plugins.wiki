@@ -11,6 +11,10 @@ Notes:
 * Angles are given in degrees. Azimuth follows the navigation convention (clockwise), see [ICST AmbiDecoder](ICST-AmbiDecoder#input).
 * `[Mode]` for group positions: `1` moves the attached sources along, `0` moves the group point only.
 
+In the plugin, the same list is shown in the help window on the tab **OSC Syntax**, grouped as below. Each entry can be expanded to show syntax, example and parameters.
+
+<img src="Screenshot_Encoder_4.0.0_Help_OSC_Syntax.png" width="500">
+
 ### Point Manipulation
 
 #### Set Source Position AED
@@ -417,6 +421,17 @@ In the [OSC Out](ICST-AmbiEncoder#osc-out) tab, positions can be sent to externa
 | ICST AmbiPlugins Standard AED Index | `/icst/ambi/sourceindex/aed [Index] [A] [E] [D]` | `/icst/ambi/groupindex/aed [Index] [A] [E] [D]` |
 
 Whether sources, groups or both are sent is set per target with the **Type** column (*All Sources*, *All Groups*, *All Sources & Groups*, *Select...*).
+
+### Point Info Output
+
+The help tab **OSC Syntax** lists the source messages under *Point Info Output*. They use the same syntax as the receiving messages, so they can be sent to another Encoder directly:
+
+<img src="Screenshot_Encoder_4.0.0_Help_OSC_Point_Info.png" width="600">
+
+| Message | Parameters |
+| ------- | ---------- |
+| `/icst/ambi/source/aed [ChannelName] [Azimuth] [Elevation] [Distance]` | Name as String, Azimuth and Elevation in degrees, relative Distance (Int/Float) |
+| `/icst/ambi/source/xyz [ChannelName] [X] [Y] [Z]` | Name as String, X/Y/Z coordinates (Int/Float) |
 
 The messages sent by the Encoder can be received by another Encoder without changes, except the `groupindex` messages, which are output only.
 
