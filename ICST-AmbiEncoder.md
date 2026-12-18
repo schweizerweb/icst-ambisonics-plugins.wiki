@@ -19,9 +19,8 @@ Since Version 4.0, the Multi-Encoder contains the [Animator](ICST-Animator), a t
 | <img src=help.png height=30> Help | Opens the help window (radar interaction, OSC syntax) |
 | <img src="Encoder_4.0.0_Animator_Buttons.png" height=30> Animator (Multi-Encoder only) | The play button switches the Animator on/off, the film reel button opens the Animator window. Both are highlighted while the Animator is active. See [ICST Animator](ICST-Animator). |
 | Radar | Top view (X/Y) and front view (X/Z). See [Radar Interaction](Radar-Interaction). |
-| Point info bar | Shows and edits channel, name and position of the selected point. |
 
-The toolbar below the radar:
+The toolbar below the radar, with the point info line on the right:
 
 ![Radar toolbar](Encoder_4.0.0_Radar_Toolbar.png)
 
@@ -31,7 +30,9 @@ The toolbar below the radar:
 | Group | Group selected sources (Multi-Encoder) |
 | Ungroup | Ungroup sources, removes the group point (Multi-Encoder) |
 | Sphere | Toggle between full and half sphere display |
-| XYZ/AED | Toggle the position display of the point info bar between cartesian (XYZ) and polar (AED) coordinates |
+| XYZ/AED | Toggle the position display of the point info line between cartesian (XYZ) and polar (AED) coordinates |
+
+The **point info line** shows the selected point: channel (CH), name and position, e.g. `CH1  Name: G1  A: 243.89°  E: 0.00°  D: 2.734`. Values can be changed by clicking them; with several points selected, Shift+click changes all selected points.
 
 >[WARNING]
 >Depending on the plug-in host, higher orders may be unavailable. Some hosts notify plugins about their number of available channels, others simply ignore non-existing channels.
