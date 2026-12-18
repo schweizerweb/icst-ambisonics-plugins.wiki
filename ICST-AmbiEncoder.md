@@ -98,9 +98,9 @@ The following parameters are available in **Multi-Encoder** only:
 
 ### Encoding
 
-![Settings_Encoding_Blauert](Screenshot_Encoder_4.0.0_Blauert_Mode.png)
+<img src="Screenshot_Encoder_4.0.0_Encoding.png" width=600>
 
-![Settings_Encoding](Screenshot_Encoder_Encoding_Distance.png)
+*Tab Encoding in version 4.0: Doppler effect, Blauert filter, distance encoding (with the list of encoding modes opened) and air absorption.*
 
 | Parameter        | Description    |
 | ------------- |:-------------|
@@ -228,6 +228,10 @@ Outside (for all channels):
 ### Blauert Filter
 
 Since version 4.0, the Encoder can colour each source depending on its direction, following the directional bands described by Jens Blauert (*Spatial Hearing*). Sounds are perceived in front, behind, above or below the listener partly because of characteristic boosts in certain frequency bands. The filter emphasises these bands according to the source position and thereby supports front/back and elevation perception, especially on loudspeaker arrays with few layers and in binaural monitoring.
+
+The filter is switched on in the [Encoding](#encoding) tab, where the mode (*Standard* or *Height Only*) and the Intensity Factor are set (1):
+
+![Settings_Encoding_Blauert](Screenshot_Encoder_4.0.0_Blauert_Mode.png)
 
 The filter consists of six peak filters. Their gain grows linearly with the Y coordinate (front/back) and the Z coordinate (above/below) of the source and is scaled by the Intensity Factor. The values below apply to a coordinate of ±1 at Intensity Factor 1:
 
