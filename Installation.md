@@ -73,7 +73,7 @@ The installer contains templates for [REAPER](https://www.reaper.fm):
 | Track templates (ICST_AmbiPlugins) | Multi-Encoder (8 and 16 sources), Decoder, and decoder setups for ICST rooms (IA Space, KompStudio, Labor) |
 | Track templates (ICST_AmbiPlugins_3rdParty) | AMBEO A-to-B, ATMOS 7.1.4, B-format FX (IEM), DearVR binaural, RØDE Soundfield, ZYLIA mic input |
 
-The templates in *ICST_AmbiPlugins_3rdParty* need third-party plugins. Download links: [ambisonics.ch](https://ambisonics.ch/icst-ambisonics-plugins/05_open_track_templates/).
+The templates in *ICST_AmbiPlugins_3rdParty* need third-party plugins. More information: [Track Templates](https://ambisonics.ch/icst-ambisonics-plugins/05_open_track_templates/) in the online guide.
 
 > [!NOTE]
 > If a previous version of the ICST AmbiPlugins is installed, clean up the REAPER template folders manually before installing the new version.
