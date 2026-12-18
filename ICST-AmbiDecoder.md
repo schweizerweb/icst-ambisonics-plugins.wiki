@@ -1,6 +1,13 @@
-![ICST AmbiDecoder with speaker settings](Screenshot_Decoder_Overview.png)
+![ICST AmbiDecoder 4.0 with speaker settings](Screenshot_Decoder_4.0.0.png)
 
-Decoder window with horizontal radar (1), vertical radar (2), point info (3), settings and help (4), speaker list (5), channel weights (6), settings menu (7), OSC (8) and Multi-Decoder mode (9).
+| # | Element | # | Element |
+| - | ------- | - | ------- |
+| 1 | Radar, top view (X/Y) | 7 | Multi-Decoder mode on/off |
+| 2 | Radar, front view (X/Z) | 8 | Number of decoder units (up to 4) |
+| 3 | Settings and help | 9 | Filter curves of all decoder units |
+| 4 | Toggle full/half sphere and XYZ/AED | 10 | Decoder units: name, speakers, order, weighting, filter, gain, mute |
+| 5 | Settings menu (Speaker, Decoding, Filter, Options) | 11 | Receive OSC from the Encoders (port, timeout) |
+| 6 | Speaker list and buttons (add, remove, scaling, test all speakers, up/down) | | |
 
 ## General
 

@@ -4,7 +4,18 @@ This Wiki provides a user manual, describing technical backgrounds and all avail
 
 ![Screenshot ICST AmbiPlugins 4.0: Multi-Encoder with four groups and the Animator](Screenshot_AmbiPlugins_4.png)
 
-![Screenshot ICST AmbiDecoder with speaker settings](Screenshot_Decoder_Overview.png)
+![Screenshot ICST AmbiDecoder 4.0 with speaker settings in Multi-Decoder mode](Screenshot_Decoder_4.0.0.png)
+
+*ICST AmbiDecoder 4.0 with the speaker settings window in Multi-Decoder mode:*
+
+| # | Element | # | Element |
+| - | ------- | - | ------- |
+| 1 | Radar, top view (X/Y) | 7 | Multi-Decoder mode on/off |
+| 2 | Radar, front view (X/Z) | 8 | Number of decoder units (up to 4) |
+| 3 | Settings and help | 9 | Filter curves of all decoder units |
+| 4 | Toggle full/half sphere and XYZ/AED | 10 | Decoder units: name, speakers, order, weighting, filter, gain, mute |
+| 5 | Settings menu (Speaker, Decoding, Filter, Options) | 11 | Receive OSC from the Encoders (port, timeout) |
+| 6 | Speaker list and buttons (add, remove, scaling, test all speakers, up/down) | | |
 
 Find individual pages here:
 
