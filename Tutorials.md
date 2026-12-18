@@ -1,6 +1,19 @@
 ## Video Tutorials
 
-Guides, video tutorials and a blog about the ICST AmbiPlugins can be found on [ambisonics.ch](https://ambisonics.ch/page/icst-ambisonics-plugins).
+> [!TIP]
+> **All videos of the ICST are on YouTube: [youtube.com/@ZHDK_ICST/videos](https://www.youtube.com/@ZHDK_ICST/videos)**
+
+### ICST Ambisonics Plugins series
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://www.youtube.com/watch?v=2GXb5tbqW1Y"><img src="https://img.youtube.com/vi/2GXb5tbqW1Y/mqdefault.jpg" alt="01 – How to Install" width="100%"></a><br><b>01 – How to Install</b></td>
+<td align="center" width="33%"><a href="https://www.youtube.com/watch?v=-U0t8sjeTsw"><img src="https://img.youtube.com/vi/-U0t8sjeTsw/mqdefault.jpg" alt="02 – Encoder and Routing" width="100%"></a><br><b>02 – Encoder and Routing</b></td>
+<td align="center" width="33%"><a href="https://www.youtube.com/watch?v=7_s-jaUQa14"><img src="https://img.youtube.com/vi/7_s-jaUQa14/mqdefault.jpg" alt="03 – OSC Part 1" width="100%"></a><br><b>03 – OSC Part 1</b></td>
+</tr>
+</table>
+
+More guides, tutorials and a blog about the ICST AmbiPlugins: [ambisonics.ch](https://ambisonics.ch/page/icst-ambisonics-plugins)
 
 ## OSC Snippets
 

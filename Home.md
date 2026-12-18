@@ -26,7 +26,7 @@ The ICST Ambisonics Plugins encode and decode the Ambisonics B-format and offer 
 | [ICST Animator](ICST-Animator) | Timeline for group movements (new in 4.0) |
 | [Radar Interaction](Radar-Interaction) | Mouse and keyboard control of the radar |
 | [OSC](OSC) | OSC messages for receiving and sending |
-| [Tutorials](Tutorials) | Videos and OSC snippets |
+| [Tutorials](Tutorials) | Video tutorials ([YouTube](https://www.youtube.com/@ZHDK_ICST/videos)) and OSC snippets |
 
 ## What's new
 
