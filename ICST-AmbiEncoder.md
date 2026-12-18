@@ -113,7 +113,7 @@ The following parameters are available in the **Multi-Encoder** only:
 
 ### Radar
 
-![Settings_Radar](Screenshot_Encoder_3.0.0_Radar.png)
+<img src="Screenshot_Encoder_4.0.0_Radar.png" width=600>
 
 In this section, the radar display settings are defined.
 
