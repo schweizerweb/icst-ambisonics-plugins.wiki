@@ -74,9 +74,13 @@ Click on the settings button opens an always-on-top window, containing all plugi
 
 ### Sources
 
-![Settings_Sources](Screenshot_Encoder_4.0.0_Sources.png)
+<img src="Screenshot_Encoder_4.0.0_Settings_Sources.png" width=700>
 
-Sources and Groups in version 4.0: Blauert filter per source (1), group context menu (3) and source selection via *Edit...* (2).
+*Tab Sources of the Multi-Encoder 4.0: ambisonics order, distance scaler and master gain at the top, then the source list and the groups (here 6 sources in the groups G1 and G2).*
+
+Details in version 4.0: Blauert filter per source (1), source selection via *Edit...* (2) and group context menu (3):
+
+![Settings_Sources](Screenshot_Encoder_4.0.0_Sources.png)
 
 This sections defines the source points (= audio channels) and optional group points.
 | Parameter        | Description    |
