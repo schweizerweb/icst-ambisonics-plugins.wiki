@@ -1,6 +1,18 @@
-The ICST Ambisonics Plugins provide Encoding and Decoding of the Ambisonics B-Format, as well as several additional tools for spatial audio production.
+<h1 align="center">ICST Ambisonics Plugins</h1>
 
-This Wiki provides a user manual, describing technical backgrounds and all available settings. It covers **version 4.0**.
+<p align="center"><b>Ambisonics encoding and decoding for spatial audio production</b><br>
+User manual for version 4.0 · developed at <a href="https://www.zhdk.ch/forschung/icst">ZHdK ICST</a></p>
+
+<p align="center">
+<a href="https://github.com/schweizerweb/icst-ambisonics-plugins/releases/latest"><img src="https://img.shields.io/github/v/release/schweizerweb/icst-ambisonics-plugins?label=release&color=e43434" alt="Latest release"></a>
+<img src="https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-555" alt="macOS, Windows, Linux">
+<img src="https://img.shields.io/badge/VST3%20%7C%20AU%20%7C%20LV2-555" alt="VST3, AU, LV2">
+<a href="https://github.com/schweizerweb/icst-ambisonics-plugins/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-555" alt="GPL-3.0"></a>
+</p>
+
+<p align="center"><b><a href="https://github.com/schweizerweb/icst-ambisonics-plugins/releases/latest">Download</a></b> · <a href="Installation">Installation</a> · <a href="ICST-Animator">Animator</a> · <a href="#whats-new">What's new</a></p>
+
+The ICST Ambisonics Plugins encode and decode the Ambisonics B-format and offer several additional tools for spatial audio production. This wiki is the user manual: it describes the technical background and all available settings.
 
 ![ICST AmbiPlugins 4.0: Multi-Encoder, Animator, Decoder and speaker filters](Screenshot_AmbiPlugins_4.0_Collage.png)
 
