@@ -34,8 +34,8 @@ The toolbar below the radar, with the point info line on the right:
 
 The **point info line** shows the selected point: channel (CH), name and position, e.g. `CH1  Name: G1  A: 243.89°  E: 0.00°  D: 2.734`. Values can be changed by clicking them; with several points selected, Shift+click changes all selected points.
 
->[WARNING]
->Depending on the plug-in host, higher orders may be unavailable. Some hosts notify plugins about their number of available channels, others simply ignore non-existing channels.
+> [!WARNING]
+> Depending on the plug-in host, higher orders may be unavailable. Some hosts notify plugins about their number of available channels, others simply ignore non-existing channels.
 
 ### Input
 
@@ -105,19 +105,29 @@ In this section, the radar display settings are defined.
 | Parameter        | Description    |
 | ------------- |:-------------|
 | Point Scaler | Allows increasing/decreasing the display size of source points |
-| Group Point Scaler | Same as above for group points |
+| Group Point Scaler | Same as above for group points (0.2 ... 4) |
+| Label in Point | Draws the point label (name) inside the point instead of next to it |
 | Zoom Center X/Y/Z | Defines the coordinate of the radar center |
 | Zoom Radius | Defines the zoom level |
+| Reset | Resets the zoom to the default center and radius (same as the Home key in the radar) |
 
 ### OSC In
 
 ![Settings_OSC_In](Screenshot_Encoder_3.0.0_OSC_In.png)
 
-This section configures OSC receiving. Receiving can be globally turned on/off, listening for standard ICST AmbiPlugin OSC messages can be enabled/disabled. **Show OSC Log** opens a new window, showing all incoming OSC messages; can be used for debugging incoming OSC messages. Warnings can optionally be hidden. A detailled report of received messages will be created in real-time. Invalid messages will be marked with red color and have a description about why it failed.
+This section configures OSC receiving.
+
+| Setting | Description |
+| ------- | ----------- |
+| Receive OSC | Turns OSC receiving on/off globally |
+| Port | Receive port (default: 50001) |
+| Listen for Standard OSC | If enabled, the Encoder reacts to the standard ICST AmbiPlugins messages (see [OSC](OSC)). Otherwise only user defined patterns are evaluated. |
+| Show OSC Log | Opens a window showing all incoming OSC messages in real time, for debugging. Invalid messages are marked red, with a description why they failed. Warnings can optionally be hidden (*hide warnings*). |
+| Definitions | List of user defined OSC patterns (see below), with **add**, **delete** and **presets...** to save and load sets of definitions |
 
 **Note: Flooding the log with high frequent OSC messages can slow down the Encoder and defer user interactions.**  
 
-In the lower section, user defined OSC commands can be defined, optionally with an action script (JavaScript). Row colors show activity of the respective OSC message (Red = Syntax error; Yellow = Syntax ok, no activity; Green = Receiving active). More information about the syntax can be found in the help section <img src="help.png" width=15>.
+In the lower section, user defined OSC commands can be defined, optionally with an action script (JavaScript). Row colors show activity of the respective OSC message (Red = Syntax error; Yellow = Syntax ok, no activity; Green = Receiving active). More information about the syntax can be found in [Tutorials](Tutorials#osc-snippets) and in the help section <img src="help.png" width=15>.
 
 Since version 3.2, the following JavaScript methods are available in addition to the position methods: `s.getGain([index])`, `s.setGain([index], [gain])`, `s.setName([index], [name])` and `s.setGroupName([index], [name])`. The complete list of methods is shown in the code editor of an OSC command.
 
@@ -146,8 +156,8 @@ Each row of the target list defines one target:
 
 ![Settings_OSC_Out_Select](Screenshot_Encoder_4.0.0_OSC_Out_Select.png)
 
->[WARNING]
->The selection refers to the **position in the list**. If sources or groups are reordered, added or removed later, the target may send different data.
+> [!WARNING]
+> The selection refers to the **position in the list**. If sources or groups are reordered, added or removed later, the target may send different data.
 
 Target configurations can be saved and recalled with **presets...**.
 

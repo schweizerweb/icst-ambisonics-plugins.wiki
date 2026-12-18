@@ -28,11 +28,6 @@ Note: The following Coordinate system of type Navigation (clockwise angle) is as
 
 The number of processed output channels corresponds to the number of defined speakers in the plug-in. A maximum of 64 channels is supported.
 
-## Viewing-Layers
-
-* Edit mode: Shows the speaker placements.
-* Standard mode: Shows all movements and placements from all connected AmbiEncoder-Plugin.
-
 ## Settings <img src=settings.png height=30>
 
 Click on the settings button opens an always-on-top window, containing all plugin settings. The individual tabs are described here:
@@ -43,7 +38,7 @@ Presets and other functions are accessed through the menu bar at the top of the 
 
 | Menu | Items |
 | ---- | ----- |
-| Speaker | **Edit mode** (toggle between speaker edit mode and source display mode), **Save preset**, **Load preset**, **Manage presets...**, **Import/Export** (e.g. CSV) |
+| Speaker | **Edit mode** (toggles between edit mode, which shows and edits the speaker placements, and presentation mode, which shows the sources of all connected Encoders via [OSC](#osc)), **Save preset**, **Load preset**, **Manage presets...**, **Import/Export** (e.g. CSV) |
 | Decoding | **Save preset**, **Load preset**, **Manage preset...** for the decoding settings (order, weighting, Multi-Decoder units) |
 | Filter | **Manage preset...** for speaker filter presets |
 | Options | **Backup all presets** (stores all preset files in a ZIP file), **Restore all presets** |
@@ -56,10 +51,10 @@ Presets and other functions are accessed through the menu bar at the top of the 
 | Columns | Description |
 | ------- | ----------- |
 | CH | Channel Index |
-| Name | Source name (display) |
-| X, Y, Z | Individual cartesian speaker coordinates (relative in Group Mode) |
-| A, E | Individual polar speaker corrdinates (relative in Group Mode) |
-| D [m] | Distance metered from the center of the room/hall in meters |
+| Name | Speaker name (display) |
+| X, Y, Z | Cartesian speaker coordinates in meters |
+| A, E | Polar speaker coordinates: azimuth and elevation in degrees |
+| D [m] | Distance from the center of the room in meters |
 | Delay [ms] | Total sound delay from speaker to center |
 | Delay comp. [ms] | Automatic Delay compensation for the speaker position in milliseconds |
 | Color | Color of the speaker in the radar view |
@@ -94,7 +89,7 @@ Each speaker has a filter bank of up to 8 filters.
 | Frequency [Hz] | Cut-off/Center-Frequency for the filter |
 | Q value | Used for all filters, except 1st order low/high pass. Can also be changed with the mouse wheel. |
 | Gain [dB] | Used for notch, peak, low/high shelf filters |
-| Graph | The filter curve is precalculated and displayed in the graph. Filters can also be edited by dragging their handles in the graph. |
+| Graph | The filter curve is pre-calculated and displayed in the graph. Filters can also be edited by dragging their handles in the graph. |
 | Presets | Settings can be loaded from presets, or saved to a new preset |
 
 ### Ambisonics

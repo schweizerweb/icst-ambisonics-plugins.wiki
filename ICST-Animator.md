@@ -13,8 +13,8 @@ Both tracks act at the same time. In every update step, the movement is applied 
 
 Playback follows the DAW transport: play starts the animation, pause/stop holds it, DAW loops are followed. The animation keeps running when the Animator window is closed.
 
->[WARNING]
->The Animator is experimental. It is not guaranteed that animations remain loadable in future versions. The dialog-based animator of earlier versions was removed; its configurations stored in older projects are no longer read. Archive exported scenes together with the plugin version used.
+> [!WARNING]
+> The Animator is experimental. It is not guaranteed that animations remain loadable in future versions. The dialog-based animator of earlier versions was removed; its configurations stored in older projects are no longer read. Archive exported scenes together with the plugin version used.
 
 ## Opening the Animator
 
@@ -76,8 +76,8 @@ The status bar at the bottom shows whether the timelines are valid. Overlapping 
 6. Confirm with **Apply** (bottom right).
 7. Move the group back to the start position in the radar, switch the Animator **on** and start DAW playback.
 
->[WARNING]
->While the Animator is on, groups cannot be positioned by hand in the radar. Switch it off before manual positioning.
+> [!WARNING]
+> While the Animator is on, groups cannot be positioned by hand in the radar. Switch it off before manual positioning.
 
 ## Movement Clips
 
@@ -172,8 +172,8 @@ The group point always stays in place.
 
 **Use Start Value** defines a start angle or start factor. For rotations, the start angle is absolute and applies to the whole clip: the group jumps to it at the clip start. If it is set on one axis, all axes of this clip become absolute. Jitter has neither timing type nor start value.
 
->[WARNING]
->Always enable **Use Start Value** for rotation and stretch. Without a start value, the action builds on the current state of the group: the value accumulates with every DAW loop, after stop/play and after pause/resume, and the end position drifts. A clip with start value shows an orange corner marker in the timeline.
+> [!WARNING]
+> Always enable **Use Start Value** for rotation and stretch. Without a start value, the action builds on the current state of the group: the value accumulates with every DAW loop, after stop/play and after pause/resume, and the end position drifts. A clip with start value shows an orange corner marker in the timeline.
 
 Jitter is smoothed noise: the actual maximum offset is about half of the displayed intensity.
 

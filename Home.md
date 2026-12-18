@@ -23,6 +23,7 @@ Find individual pages here:
 * [ICST AmbiDecoder](ICST-AmbiDecoder)
 * [ICST Animator](ICST-Animator)
 * [Radar Interaction](Radar-Interaction)
+* [OSC](OSC)
 * [Tutorials](Tutorials)
 
 ## What's new
